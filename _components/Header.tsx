@@ -272,7 +272,7 @@ const Header = () => {
                     <div className="flex items-center gap-11">
                    
                      <DropdownMenu>
-                    <DropdownMenuTrigger className="text-foreground"><Image src='/OIP.jfif' width={30} height={30} alt="profile" className="rounded-full"/></DropdownMenuTrigger>
+                    <DropdownMenuTrigger className="text-foreground"><Image src='/OIP.jfif' width={30} height={30} unoptimized={true} alt="profile" className="rounded-full"/></DropdownMenuTrigger>
                     <DropdownMenuContent side="bottom" align="start" >
                   <DropdownMenuItem>{profile?.name}</DropdownMenuItem>
                   <DropdownMenuItem>{profile?.email}</DropdownMenuItem>
