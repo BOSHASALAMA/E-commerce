@@ -269,7 +269,7 @@ const Header = () => {
                     <div className="flex items-center gap-11">
                    
                      <DropdownMenu>
-                    <DropdownMenuTrigger className="text-foreground"><img src='/OIP.jfif'  alt="profile" className="w-8 h-8 rounded-full"/></DropdownMenuTrigger>
+                    <DropdownMenuTrigger className="text-foreground"><img src='/profile.webP'  alt="profile" className="w-8 h-8 rounded-full"/></DropdownMenuTrigger>
                     <DropdownMenuContent side="bottom" align="start" >
                   <DropdownMenuItem>{profile?.name}</DropdownMenuItem>
                   <DropdownMenuItem>{profile?.email}</DropdownMenuItem>
@@ -342,7 +342,7 @@ const Header = () => {
                     <div className="flex items-center gap-11">
                    
                      <DropdownMenu>
-                    <DropdownMenuTrigger className="text-foreground"><Image src='/OIP.jfif' width={30} height={30} alt="profile" className="rounded-full"/></DropdownMenuTrigger>
+                    <DropdownMenuTrigger className="text-foreground"><img src='/profile.webP'  alt="profile" className="w-8 h-8 rounded-full"/></DropdownMenuTrigger>
                     <DropdownMenuContent side="bottom" align="start" >
                   <DropdownMenuItem>{profile?.name}</DropdownMenuItem>
                   <DropdownMenuItem>{profile?.email}</DropdownMenuItem>
