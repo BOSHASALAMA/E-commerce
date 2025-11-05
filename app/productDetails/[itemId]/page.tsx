@@ -89,7 +89,7 @@ const filtered: any = concatArray.filter((ele)=>{
                             <MainImageSkeleton  />
                         ) : (
                             thumbnail ? (
-                                <img src={thumbnail} alt="Selected product" className="w-full h-full object-fill" />
+                                <img src={thumbnail} alt="Selected product" className="w-full h-full object-cover" />
                             ) : (
                                 <div className="w-full h-full bg-gray-200 flex items-center justify-center">No Image</div>
                             )

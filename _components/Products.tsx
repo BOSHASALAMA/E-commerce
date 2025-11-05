@@ -9,6 +9,8 @@ import { ShoppingCart, Heart } from 'lucide-react';
 import { useCart } from '@/Context/context';
 import { topTrending } from '@/utils/filters';
 import Link from 'next/link';
+import { useRef } from 'react'
+import {motion} from 'framer-motion'
 
 const ProductSkeleton = () => (
   <div className="rounded-lg overflow-hidden shadow-lg bg-white">
@@ -30,6 +32,7 @@ const Products = () => {
   const [isLogin, setIsLogin] = useState<string | null>(null);
   const [isMobile, setIsMobile] = useState(false);
   const { handleWishlist, wishlist, handleCart, profile } = useCart();
+  const scrollRef = useRef(null)
 
      useEffect(()=>{
 setProducts(Product)
@@ -59,13 +62,13 @@ const filteredProduct = products.filter((ele)=>{
           <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
             Top Trending
           </h2>
-          <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 mx-auto mb-8 rounded-full"></div>
+          <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-green-600 mx-auto mb-8 rounded-full"></div>
           <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
             Discover the most popular products loved by our customers.
           </p>
         </div>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      <div ref={scrollRef} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
         {isLoading ? (
           // Show 8 skeleton loaders while loading
           [...Array(8)].map((_, index) => (
@@ -74,7 +77,11 @@ const filteredProduct = products.filter((ele)=>{
         ) : (
           // Show actual products when loaded
           topTrending.map((product , i) => (
-     <div key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
+     <motion.div 
+      initial={{opacity:0,y:50}}
+      whileInView={{opacity:1,y:0}}
+      viewport={{ once: true }}
+      key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
         
         <div className="w-full h-[300px] relative overflow-hidden">
           <Image
@@ -127,24 +134,24 @@ const filteredProduct = products.filter((ele)=>{
           </div>
       
         </div>
-    </div>
+    </motion.div>
         )))}
       </div>
         <div className="text-center py-16 px-4 mt-32">
           <div className="animate-fade-in-up">
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
-              <span className="text-orange-500">Hot Deals!</span>
+              <span className="text-orange-500 dark:text-cyan-500">Hot Deals!</span>
               <span className="block text-2xl md:text-4xl lg:text-5xl font-bold text-muted-foreground dark:text-gray-300 mt-2">
                 Get our best prices
               </span>
             </h2>
-            <div className="w-24 h-1 bg-linear-to-r from-green-500 to-blue-600 mx-auto mb-8 rounded-full"></div>
+            <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-green-600 mx-auto mb-8 rounded-full"></div>
             <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
               Don't miss out on our limited-time offers and exclusive discounts.
             </p>
           </div>
         </div>
-  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 ">
+  <div ref={scrollRef} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 ">
         {isLoading ? (
           // Show 8 skeleton loaders while loading
           [...Array(8)].map((_, index) => (
@@ -153,7 +160,11 @@ const filteredProduct = products.filter((ele)=>{
         ) : (
           // Show actual products when loaded
           filteredProduct.map((product , i) => (
-     <div key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
+     <motion.div
+        initial={{opacity:0,y:50}}
+        whileInView={{opacity:1,y:0}}
+        viewport={{ once: true }}
+     key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
         
         <div className="w-full h-[300px] relative overflow-hidden">
           <Image
@@ -203,7 +214,7 @@ const filteredProduct = products.filter((ele)=>{
           </p>
           </div>
           <div className="mt-4 flex gap-2 items-center">
-            <p className=" text-[17px] font-bold text-orange-500 ">
+            <p className=" text-[17px] font-bold text-orange-500 dark:text-cyan-500 ">
               {product?.product_price}
             </p>
               <p className="text-muted-foreground text-[14px] line-through">
@@ -211,7 +222,7 @@ const filteredProduct = products.filter((ele)=>{
             </p>
           </div>
         </div>
-    </div>
+    </motion.div>
 
       )))}
         
@@ -224,8 +235,12 @@ const filteredProduct = products.filter((ele)=>{
             <ProductSkeleton key={index} />
           ))
         ) : (
-          <div className='grid grid-cols-2 gap-5 mt-36 text-white'>
-<div className='col-span-1 py-12 px-5 bg-cover bg-center banner-2 rounded-md'>
+          <div ref={scrollRef} className='grid grid-cols-2 gap-5 mt-36 text-white'>
+<motion.div 
+  initial={{opacity:0,y:50}}
+  whileInView={{opacity:1,y:0}}
+  transition={{duration:.8}}
+  className='col-span-1 py-12 px-5 bg-cover bg-center banner-2 rounded-md'>
 <div className='text-lg'>
   <p className='font-bold'>Super Sale</p>
 <p className=' font-bold'>Men Clothes, Save Up To 40% OFF</p>
@@ -234,8 +249,12 @@ const filteredProduct = products.filter((ele)=>{
 <Link href='/categories/clothes'><p className='inline text-xs font-bold'>Shop Clothes</p></Link>
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
-</div>
-  <div className='col-span-1 py-12 px-5 bg-cover bg-center banner-1 rounded-md'>
+</motion.div>
+  <motion.div 
+  initial={{opacity:0,y:50}}
+  whileInView={{opacity:1,y:0}}
+  transition={{duration:.8}}
+  className='col-span-1 py-12 px-5 bg-cover bg-center banner-1 rounded-md'>
 <div className='text-lg'>
   <p className='font-bold'>The Best Headphones </p>
 <p className=' font-bold'>Smart ai noise collection</p>
@@ -244,7 +263,7 @@ const filteredProduct = products.filter((ele)=>{
 <Link href='/categories/electronics'><p className='inline text-xs font-bold'>Shop Headphone</p></Link>
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
-</div>
+</motion.div>
      </div>   
         )}
       </div>

@@ -14,7 +14,7 @@ import { Profile, AllProducts } from '@/types';
 import { useCart } from '@/Context/context';
 import { clothescategory, shoesCategory, electronicsCategory, furnitureCategory } from '@/utils';
 import { toast } from "sonner";
-import { Heart } from 'lucide-react';
+import { Heart, ShoppingCart } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 interface Order {
@@ -184,18 +184,17 @@ const Header = () => {
         };
 
   return (
-       <nav className="flex items-center justify-between px-6 md:px-16 lg:px-24 xl:px-32 py-4 shadow-xl  bg-background fixed z-50 w-full">
+       <nav className="flex items-baseline justify-between px-6 md:px-16 lg:px-24 xl:px-32 py-4 shadow-xl  bg-background transition-colors duration-200 fixed z-50 w-full">
 
             <Link href="/" className="flex items-center">
-                <img src="/logo3.png"  alt="Logo" className="w-[50px] "  />
-                <span className="text-orange-500 text-2xl font-medium">Orvex</span>
+                <span style={{fontFamily:'"Pacifico", cursive'}} className="text-orange-500 dark:text-cyan-500 text-4xl font-bold  ">Orvex</span>
             </Link>
 
             {/* Desktop Menu */}
             <div className="hidden sm:flex items-center gap-8 ">
                 <Link href="/" className="text-foreground">Home</Link>
-                <Link href="#" className="text-foreground " onClick={() => window.scrollTo(0, 700)}>About</Link>
-                <Link href="" className="text-foreground">Orders</Link>
+                <Link href="#" className="text-foreground " onClick={(e) => { e.preventDefault(); document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' }); }}>About</Link>
+                <Link href="" className="text-foreground" onClick={(e) => { e.preventDefault(); document.getElementById('specifications')?.scrollIntoView({ behavior: 'smooth' }); }}>Testimonials</Link>
                 <div className="relative">
                   <DropdownMenu>
                     <DropdownMenuTrigger className="text-foreground">Categories</DropdownMenuTrigger>
@@ -241,7 +240,7 @@ const Header = () => {
 
                 <div className="flex items-center gap-4 ">
                     <div className="relative cursor-pointer" onClick={handleWishlistDetails}>
-                        <Heart className="h-5 w-5 text-[#615fff] hover:text-red-500 transition-colors" />
+                        <Heart className="h-5 w-5  hover:text-red-500 transition-colors" />
                         {wishlist.length > 0 && (
                             <button className="absolute -top-2 -right-3 text-xs text-white bg-red-500 w-[18px] h-[18px] rounded-full">
                                 {wishlist.length}
@@ -250,10 +249,8 @@ const Header = () => {
                     </div>
 
                     <div className="relative cursor-pointer">
-                        <svg width="18" height="18" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"onClick={handleCartDetails}>
-                            <path d="M.583.583h2.333l1.564 7.81a1.17 1.17 0 0 0 1.166.94h5.67a1.17 1.17 0 0 0 1.167-.94l.933-4.893H3.5m2.333 8.75a.583.583 0 1 1-1.167 0 .583.583 0 0 1 1.167 0m6.417 0a.583.583 0 1 1-1.167 0 .583.583 0 0 1 1.167 0" stroke="#615fff" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                        <button className="absolute -top-2 -right-3 text-xs text-white bg-indigo-500 w-[18px] h-[18px] rounded-full" >{cartCount}</button>
+                        <ShoppingCart onClick={handleCartDetails} className="hover:text-cyan-500"/>
+                        <button className="absolute -top-2 -right-3 text-xs text-white bg-cyan-500 w-[18px] h-[18px] rounded-full" >{cartCount}</button>
                     </div>
                 </div>
 
@@ -295,10 +292,10 @@ const Header = () => {
             </button>
 
             {/* Mobile Menu */}
-            <div className={`${open ? 'flex' : 'hidden'} absolute top-[60px] left-0 w-full bg-background shadow-md py-4 flex-col items-start gap-2 px-5 text-sm md:hidden`}>
+            <div className={`${open ? 'flex' : 'hidden'} absolute top-[60px] left-0 w-full bg-background transition-colors duration-200 shadow-md py-4 flex-col items-start gap-2 px-5 text-sm md:hidden`}>
                 <Link href="/" className="block text-foreground">Home</Link>
-                <Link href="#" className="block text-foreground" onClick={() => window.scrollTo(0, 500)}>About</Link>
-                <Link href="#" className="block text-foreground">Contact</Link>
+                <Link href="#" className="block text-foreground" onClick={(e) => { e.preventDefault(); document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' }); }}>About</Link>
+                <Link href="#" className="block text-foreground" onClick={(e) => { e.preventDefault(); document.getElementById('specifications')?.scrollIntoView({ behavior: 'smooth' }); }}>Testimonials</Link>
                                 <DropdownMenu>
   <DropdownMenuTrigger className="text-foreground">Categories</DropdownMenuTrigger>
   <DropdownMenuContent>
@@ -318,7 +315,7 @@ const Header = () => {
 
                 <div className="flex items-center gap-4 mt-3">
                     <div className="relative cursor-pointer" onClick={handleWishlistDetails}>
-                        <Heart className="h-5 w-5 text-[#615fff] hover:text-red-500 transition-colors" />
+                        <Heart className="h-5 w-5  hover:text-red-500 transition-colors" />
                         {wishlist.length > 0 && (
                             <button className="absolute -top-2 -right-3 text-xs text-white bg-red-500 w-[18px] h-[18px] rounded-full">
                                 {wishlist.length}
@@ -327,9 +324,7 @@ const Header = () => {
                     </div>
 
                     <div className="relative cursor-pointer">
-                        <svg width="18" height="18" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"onClick={handleCartDetails}>
-                            <path d="M.583.583h2.333l1.564 7.81a1.17 1.17 0 0 0 1.166.94h5.67a1.17 1.17 0 0 0 1.167-.94l.933-4.893H3.5m2.333 8.75a.583.583 0 1 1-1.167 0 .583.583 0 0 1 1.167 0m6.417 0a.583.583 0 1 1-1.167 0 .583.583 0 0 1 1.167 0" stroke="#615fff" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
+                         <ShoppingCart onClick={handleCartDetails}/>
                         <button className="absolute -top-2 -right-3 text-xs text-white bg-indigo-500 w-[18px] h-[18px] rounded-full" >{cartCount}</button>
                     </div>
                 </div>

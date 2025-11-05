@@ -24,7 +24,7 @@ const Hero = () => {
  
   return (
 
-  <div className="relative overflow-hidden w-full h-full py-20 transition-colors duration-300">
+  <div className="relative overflow-hidden w-full h-full py-22 transition-colors duration-300">
       <Carousel slides={slideData} />
     </div>
   )

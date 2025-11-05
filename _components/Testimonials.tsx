@@ -1,4 +1,5 @@
-import React from 'react'
+'use client'
+import {motion} from 'framer-motion'
 
 const Testimonials = () => {
        const cardsData = [
@@ -59,13 +60,17 @@ const Testimonials = () => {
 
   return (
    <>
-            <div className="text-center py-16 px-4">
+            <div id="testimonials" className="text-center py-16 px-4">
               <div className="animate-fade-in-up">
-                <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
+                <motion.h2 
+                initial={{opacity:0,y:50}}
+                whileInView={{opacity:1,y:0}}
+                transition={{duration:.8}} 
+                className="text-xl md:text-3xl lg:text-4xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
                   What Our Customers Say
-                </h2>
-                <div className="w-24 h-1 bg-linear-to-r from-blue-500 to-purple-600 mx-auto mb-8 rounded-full"></div>
-                <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+                </motion.h2>
+                <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-purple-700 mx-auto mb-8 rounded-full"></div>
+                <p className="text-muted-foreground text-sm md:text-lg max-w-3xl mx-auto leading-relaxed">
                   Hear from our satisfied customers about their experience with our products and services.
                 </p>
               </div>

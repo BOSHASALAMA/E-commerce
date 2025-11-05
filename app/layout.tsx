@@ -28,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className='bg-background text-foreground transition-colors duration-300 overflow-x-hidden'>
+        className='bg-background text-foreground transition-colors duration-200 overflow-x-hidden'>
           <CartProvider>
             <Header/>
             {children}

@@ -1,5 +1,4 @@
 export interface Item {
-
 category: Category;
 description: string;
 id: number;

@@ -2,17 +2,17 @@ import { AllProducts } from "@/types";
 
 export const Product:AllProducts[] = [
 {
-asin:"B0BB2JC2QX",
-product_title:"ZITY Men Flannel Hoodie Shirts Casual Button Down Plaid Shirt Jackets for Men Long Sleeve Stylish Hooded with Pocket",
-product_price:"$23.98",
-product_original_price:"$40.99",
+asin:"B07BN4C7XP",
+product_title:"Amazon Essentials Men's Lightweight Water-Resistant Packable Hooded Puffer Jacket",
+product_price:"19.08",
+product_original_price:"$34.01",
 currency:"USD",
-product_star_rating:"4.4",
+product_star_rating:"4.6",
 product_num_ratings:2263,
 product_url:"https://www.amazon.com/dp/B0BB2JC2QX",
-product_photo:"https://m.media-amazon.com/images/I/81x2mbPJiBL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/81SzjyKLJmL._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$23.98",
+product_minimum_offer_price:"$19.08",
 is_best_seller:false,
 is_amazon_choice:true,
 is_prime:false,
@@ -23,17 +23,17 @@ has_variations:true,
 product_badge:"Overall Pick"
 },
 {
-asin:"B077ZJXCTS",
-product_title:"Gildan Mens Crew T-Shirts, Multipack, Style G1100 OEKO-TEX STANDARD 100",
-product_price:"$20.99",
+asin:"B0CGR9XYVT",
+product_title:"Sailwind Mens Henley Long/Short Sleeve T-Shirt Cotton Casual Shirt",
+product_price:"19.99",
 product_original_price:null,
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.3",
 product_num_ratings:317413,
 product_url:"https://www.amazon.com/dp/B077ZJXCTS",
-product_photo:"https://m.media-amazon.com/images/I/710o0VupScL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/810yWdaJXPL._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$20.99",
+product_minimum_offer_price:"19.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -44,17 +44,17 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B0C61W2MVF",
-product_title:"duwqcui 3 Pcs Men Oversized Heavy Cotton Summer T-Shirts Vintage Tee Loose Fit Short Sleeve Casual Tshirts for Men Women",
-product_price:"$32.89",
-product_original_price:null,
+asin:"B00JUM4CT4",
+product_title:"Hanes, Ecosmart Fleece Full-zip Hoodie for Men, Hooded Sweatshirt",
+product_price:"$12.99",
+product_original_price:"$18.99",
 currency:"USD",
 product_star_rating:"4.5",
 product_num_ratings:1489,
 product_url:"https://www.amazon.com/dp/B0C61W2MVF",
-product_photo:"https://m.media-amazon.com/images/I/71InQyE-w8L._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/71QyRZzbaUL._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$32.89",
+product_minimum_offer_price:"$12.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -86,17 +86,17 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B08JGBB9N1",
-product_title:"BALENNZ Athletic Shorts for Men with Pockets and Elastic Waistband Quick Dry Activewear",
-product_price:"$22.98",
-product_original_price:"$43.99",
+asin:"B0C8NT7R47",
+product_title:"Comdecevis Men's Casual Cargo Pants Workout Joggers Stretch Sweatpants Hiking Drawstring Tactical Pants with Multi Pockets",
+product_price:"$19.99",
+product_original_price:"$32.99",
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.2",
 product_num_ratings:29563,
 product_url:"https://www.amazon.com/dp/B08JGBB9N1",
-product_photo:"https://m.media-amazon.com/images/I/61PZ3tbQ+eL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/61BkAS5SZZL._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$22.98",
+product_minimum_offer_price:"$19.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -106,17 +106,17 @@ delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest d
 has_variations:true,
 product_badge:"Limited time deal",
 },{
-asin:"B0777FLXKP",
-product_title:"FZ FANTASTIC ZONE Winter Beanie Hat Scarf Touchscreen Gloves Set for Men and Women, Beanie Gloves Neck Warmer Set with Warm Knit Fleece Lined",
-product_price:"$22.99",
+asin:"B085YVTBPV",
+product_title:"Amazon Essentials mens Fleece Crewneck Sweatshirt (Available in Big & Tall)",
+product_price:"$12.80",
 product_original_price:null,
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.5",
 product_num_ratings:11041,
 product_url:"https://www.amazon.com/dp/B0777FLXKP",
-product_photo:"https://m.media-amazon.com/images/I/71c4kOhwp9L._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/81j8BK9hOSL._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$22.99",
+product_minimum_offer_price:"$12.80",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -127,17 +127,17 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B0CCN9QQ48",
-product_title:"Mylldey Mens Sweater Cardigan Knitted Long Sleeve Men Sweaters Fall",
-product_price:"$27.19",
-product_original_price:"$31.99",
+asin:"B0CD1Z7H6R",
+product_title:"PLEPAN Men's Casual Cargo Pants Drawstring Hiking Pants Workout Tactical Joggers Sweatpants for Men",
+product_price:"$17.99",
+product_original_price:null,
 currency:"USD",
-product_star_rating:"4.4",
+product_star_rating:"4.2",
 product_num_ratings:688,
 product_url:"https://www.amazon.com/dp/B0CCN9QQ48",
-product_photo:"https://m.media-amazon.com/images/I/71TmRAyNnrL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/617TbkkZC4L._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$27.19",
+product_minimum_offer_price:"$17.99",
 is_best_seller:false,
 is_amazon_choice:true,
 is_prime:false,
@@ -148,17 +148,17 @@ has_variations:true,
 product_badge:"Overall Pick"
 },
 {
-asin:"B0D4HDRGB7",
-product_title:"JOANOVA Clo Men Casual Classic Raglan Basic Soft Cotton 3/4 Long Sleeve Sports Baseball Jerseys T Shirts",
-product_price:"$18.95",
-product_original_price:null,
+asin:"B0BV241H3F",
+product_title:"COOFANDY Men's Linen Shirts Short Sleeve Casual Shirts Button Down Shirt for Men Beach Summer Wedding Shirt",
+product_price:"$29.99",
+product_original_price:"$34.99",
 currency:"USD",
-product_star_rating:"4.5",
+product_star_rating:"4.3",
 product_num_ratings:32,
 product_url:"https://www.amazon.com/dp/B0D4HDRGB7",
-product_photo:"https://m.media-amazon.com/images/I/816GjYHP2jL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/81+oQBvBR-L._AC_SL1500_.jpg",
 product_num_offers:1,
-product_minimum_offer_price:"$18.95",
+product_minimum_offer_price:"$29.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -344,7 +344,7 @@ currency:"USD",
 product_star_rating:"4.8",
 product_num_ratings:11843,
 product_url:"https://www.amazon.com/dp/B0DZ75TN5F",
-product_photo:"https://m.media-amazon.com/images/I/61aPY8odPSL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/1319361592/photo/ipad-pro-11-inch-2021-model-with-apple-m1-chip-on-a-desk-with-magic-keyboard-and-apple-pencil.jpg?s=612x612&w=0&k=20&c=nmAo8mO8JpG84-5x3zbvAS3edf9D9Bro64kOrUtQgZ8=",
 product_num_offers:5,
 product_minimum_offer_price:"$286.08",
 is_best_seller:false,
@@ -376,17 +376,17 @@ delivery:"FREE delivery Tue, Nov 4Or fastest delivery Tomorrow, Oct 31",
 has_variations:true,
 product_badge:"Limited time deal"
 },{
-asin:"B0FTGM4KGT",
-product_title:"2 Gumstick Batteries and Charger for Sony NC-5WM NC-6WM NH-9WM NH-10WM NH-14WM 1-528-231-11 WM-701C WM-EX921 D-E888 D-E900 D-E905 D-E990 D-E999 WM-RX707 WM-F100 WM-FX675 Player",
-product_price:"$23.99",
-product_original_price:null,
+asin:"B0DZD9S5GC",
+product_title:"Apple 2025 MacBook Air 13-inch Laptop with M4 chip: Built for Apple Intelligence, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 256GB SSD Storage, 12MP Center Stage Camera, Touch ID; Midnight EPEAT",
+product_price:"$799.00",
+product_original_price:"$999.00",
 currency:"USD",
-product_star_rating:'4.5',
+product_star_rating:'4.8',
 product_num_ratings:0,
 product_url:"https://www.amazon.com/dp/B0FTGM4KGT",
-product_photo:"https://m.media-amazon.com/images/I/81iYpRL03cL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/2211996735/photo/unboxing-new-macbook-air-15-inch-with-m4-chip-in-midnight-color.jpg?s=612x612&w=0&k=20&c=8mr3eBD6dFTzEA7P3ljBXrDXX_qalOv8Wxb6Pp6tffA=",
 product_num_offers:1,
-product_minimum_offer_price:"$23.99",
+product_minimum_offer_price:"$739.71",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -396,17 +396,17 @@ delivery:"FREE delivery Nov 13 - 21 on $35 of items shipped by AmazonOr fastest 
 has_variations:false,
 product_badge: "",
 },{
-asin:"B00008BFZH",
-product_title:"Snap Circuits Jr. SC-100 Electronics Exploration Kit, Over 100 Projects, Full Color Project Manual, 28 Parts, STEM Educational Toy for Kids 8 +",
-product_price:"$26.99",
-product_original_price:"$32.99",
+asin:"B0CL5KNB9M",
+product_title:"PlayStation®5 Digital Edition (slim)",
+product_price:"499.00",
+product_original_price:null,
 currency:"USD",
-product_star_rating:"4.8",
+product_star_rating:"4.7",
 product_num_ratings:28336,
 product_url:"https://www.amazon.com/dp/B00008BFZH",
-product_photo:"https://m.media-amazon.com/images/I/91THy3rMlCL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/1408099652/photo/xbox.jpg?s=612x612&w=0&k=20&c=U35tDYndjlTUebitLvkqE1_xbzCihjRhlGaE9mmD7ck=",
 product_num_offers:4,
-product_minimum_offer_price:"$15.00",
+product_minimum_offer_price:"$396.01",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -416,17 +416,17 @@ delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest d
 has_variations:false,
 product_badge: "",
 },{
-asin:"B08HK5SXH1",
-product_title:"pxton Walkie Talkies Rechargeable Long Range Two-Way Radios with Earpieces,2-Way Radios UHF Handheld Transceiver Walky Talky with Flashlight Li-ion Battery and Charger（2 Pack）",
-product_price:"$20.00",
-product_original_price:"$26.99",
+asin:"B09V3GZD32",
+product_title:"Apple Studio Display - Standard Glass - Tilt-Adjustable Stand",
+product_price:"1,481.16",
+product_original_price:null,
 currency:"USD",
-product_star_rating:"4.5",
+product_star_rating:"4.6",
 product_num_ratings:5906,
 product_url:"https://www.amazon.com/dp/B08HK5SXH1",
-product_photo:"https://m.media-amazon.com/images/I/61ll-wqCZdL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/1002133054/photo/keyboard-mouse-and-computer-desktop-on-wooden-desk-with-lamp-in-work-area-interior-real-photo.jpg?s=612x612&w=0&k=20&c=7TD9Rvv70jMjZwkMlBB3UjC4CcbC39dB8C3v_JIh1iw=",
 product_num_offers:1,
-product_minimum_offer_price:"$20.00",
+product_minimum_offer_price:"1,481.16",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:true,
@@ -445,7 +445,7 @@ currency:"USD",
 product_star_rating:"4.5",
 product_num_ratings:28189,
 product_url:"https://www.amazon.com/dp/B0DGHMNQ5Z",
-product_photo:"https://m.media-amazon.com/images/I/61iBtxCUabL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/1366647237/photo/airpods-3-generations-on-a-white-background.jpg?s=612x612&w=0&k=20&c=y6iFJKYrte7pWpssX_GPzjI610cHmk_pUpOaPC-hxUs=",
 product_num_offers:5,
 product_minimum_offer_price:"$92.69",
 is_best_seller:false,
@@ -466,7 +466,7 @@ currency:"USD",
 product_star_rating:"4.4",
 product_num_ratings:1398,
 product_url:"https://www.amazon.com/dp/B0FQFB8FMG",
-product_photo:"https://m.media-amazon.com/images/I/61solmQSSlL._AC_UY654_FMwebp_QL65_.jpg",
+product_photo:"https://media.istockphoto.com/id/1366647017/photo/airpods-3-generations-on-a-black-background.jpg?s=612x612&w=0&k=20&c=Yon8AEJkTFMwko65OVLmqYj8ZL20VpMpaNNzW5RHlD4=",
 product_num_offers:4,
 product_minimum_offer_price:"$239.10",
 is_best_seller:false,
@@ -653,24 +653,23 @@ product_badge:"Limited time deal"
 
 export const clothescategory:AllProducts[]=[
     {
-asin:"B0BB2JC2QX",
-product_title:"ZITY Men Flannel Hoodie Shirts Casual Button Down Plaid Shirt Jackets for Men Long Sleeve Stylish Hooded with Pocket",
-product_price:"$23.98",
-product_original_price:"$40.99",
+asin:"B07BN4C7XP",
+product_title:"Amazon Essentials Men's Lightweight Water-Resistant Packable Hooded Puffer Jacket",
+product_price:"19.08",
+product_original_price:"$34.01",
 currency:"USD",
-product_star_rating:"4.4",
+product_star_rating:"4.6",
 product_num_ratings:2263,
 product_url:"https://www.amazon.com/dp/B0BB2JC2QX",
-product_photo:"https://m.media-amazon.com/images/I/81x2mbPJiBL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/81x2mbPJiBL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81gxhIhrFVL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/91TS2+igefL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81g1lc4xgkL._AC_SL1500_.jpg"],
-about_product:["PREMIUM FABRIC: This men's plaid shirt is made of high quality flannel fabric, soft, skin-friendly, comfortable and breathable. Mens flannel Shirt will give you a more comfortable wearing experience",
-"STYLISH DESIGN: Men's button down shirt designed with a modern style, drawstring hood and button-down closure, plaid pattern, an utility chest pocket, wearcomfort and fashion sense",
-"EASY TO MATCH: The men's flannel hoodie can be paired with jeans, trousers, t-shirt, sweater, boot, leather shoes, etc. Available in a variety of colors and sizes, it's easy to find the perfect fit for you",
-"OCCASIONS: Men plaid hooded jacket shirt is often thought upon as the most versatile item a man can own. Men's long sleeve casual shirt is great for daily wear and various casual activities, such as lounging, street wear, shopping, casual daily life, traveling, working, office, and school, or as practical workwear, etc. Suitable for autumn, winter and spring. If there is ever a situation which brings with uncertainty regarding the dress code, the Flannel shirt is fail-proof",
-"NOTES: Men's plaid hoodie shirt is suitable for machine or hand washing and are not prone to pilling or fading. US size. Please choose the size r"],
+product_photo:"https://m.media-amazon.com/images/I/81SzjyKLJmL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/81SzjyKLJmL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/61KgXmeC6iL._AC_SL1001_.jpg"
+,"https://m.media-amazon.com/images/I/71xMTmeH7+L._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71c+r2fwUaL._AC_SL1500_.jpg"],
+about_product:["REGULAR FIT: Comfortable, easy fit through the shoulders, chest, and waist."
+,"WATER-RESISTANT NYLON TAFFETA: Nylon plain weave shell and lining fabric. Fully lined, quilted and insulated. (100% polyester shell and lining fabric on Marble print colorway)."
+,"COLD-WEATHER STYLING: Stay warm in this versatile water-resistant lightweight puffer jacket featuring a full-length center-front zipper and hood."
+,"DETAILS: Two zippered hand pockets and elasticated hood opening, cuffs and bottom opening. Jacket packs neatly into included carrying bag with a drawstring closure."],
 product_num_offers:1,
 product_minimum_offer_price:"$23.98",
 is_best_seller:false,
@@ -683,27 +682,26 @@ has_variations:true,
 product_badge:"Overall Pick"
 },
 {
-asin:"B077ZJXCTS",
-product_title:"Gildan Mens Crew T-Shirts, Multipack, Style G1100 OEKO-TEX STANDARD 100",
-product_price:"$20.99",
+asin:"B0CGR9XYVT",
+product_title:"Sailwind Mens Henley Long/Short Sleeve T-Shirt Cotton Casual Shirt",
+product_price:"$19.99",
 product_original_price:null,
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.3",
 product_num_ratings:317413,
 product_url:"https://www.amazon.com/dp/B077ZJXCTS",
-product_photo:"https://m.media-amazon.com/images/I/710o0VupScL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/710o0VupScL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/61KX1UZi9LL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/517mOUueTBL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/712fxKCtxXL._AC_SL1500_.jpg"],
-about_product:["Soft, breathable cotton"
-,"Moisture wicking technology keeps you cool and dry"
-,"Tag-free to prevent irritation"
-,"Classic length for easy tucking"
-,"Durable stitching"
-,"Lay-flat collar"],
+product_photo:"https://m.media-amazon.com/images/I/810yWdaJXPL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/810yWdaJXPL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/814rqQ5RXTL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81PIMzr7qqL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81jB+Yo3EXL._AC_SL1500_.jpg"],
+about_product:["Textured fabric that's soft, light & comfortable"
+,"Regular fit fall cotton raglan shirts.Four buttons design.Distressed seams for a rugged look. It's a good spring, fall and winter casual t-shirt."
+,'US size.Model in size M.Model information(Height:6`1",Weight:189Ib,Chest:41.3")'
+,"Suit for casual occasions work, sports, holiday, beach and daily wear etc.It is a gift that will satisfy your son, husband, father and friends."
+,"Machine Washable, do not bleach, tumble dry low."],
 product_num_offers:1,
-product_minimum_offer_price:"$20.99",
+product_minimum_offer_price:"$19.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -714,27 +712,26 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B0C61W2MVF",
-product_title:"duwqcui 3 Pcs Men Oversized Heavy Cotton Summer T-Shirts Vintage Tee Loose Fit Short Sleeve Casual Tshirts for Men Women",
-product_price:"$32.89",
-product_original_price:null,
+asin:"B00JUM4CT4",
+product_title:"Hanes, Ecosmart Fleece Full-zip Hoodie for Men, Hooded Sweatshirt",
+product_price:"$12.99",
+product_original_price:"$18.99",
 currency:"USD",
 product_star_rating:"4.5",
 product_num_ratings:1489,
 product_url:"https://www.amazon.com/dp/B0C61W2MVF",
-product_photo:"https://m.media-amazon.com/images/I/71InQyE-w8L._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/71InQyE-w8L._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/51GLtVi0kGL._AC_.jpg"
-,"https://m.media-amazon.com/images/I/71Cz1VTretL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/614OkrHVkaL._AC_SL1500_.jpg"],
-about_product:["FLEECE TO FEEL GOOD ABOUT - This men's pullover sweatshirt is made with cotton sourced from American farms."
-,"STAYS SOFT - Thick, sturdy fleece keeps this crewneck sweatshirt warm and cozy."
-,"UNISEX SIZING - This sweatshirt is designed with a standard men’s fit that also creates an effortless, oversized look for women. Female model is 5'8 and wearing a size medium."
-,"MADE TO LAST - Double-needle stitching at the neck and armholes adds extra quality and sturdiness to this men's sweatshirt."
-,"CLASSIC SILHOUETTE - Basic crewneck sweatshirt shaping for that versatile look you love."
-,"BIG & TALL OPTIONS - This pullover sweatshirt is available in Big Men's sizing up to 3XL, so you can find your perfect fit."],
+product_photo:"https://m.media-amazon.com/images/I/71QyRZzbaUL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/71QyRZzbaUL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71UVdqCKCHL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71FG9jRwb1L._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/61uw8YYqg2L._AC_SL1500_.jpg"],
+about_product:["FLEECE TO FEEL GOOD ABOUT - This Hanes EcoSmart zip-up hoodie is made with cotton sourced from American farms."
+,"CLASSIC ZIP-FRONT SILHOUETTE - Hooded sweatshirt with full-zip front featuring a drawstring hood and front pockets."
+,'UNISEX SIZING - This zip-up hoodie is designed with a standard men’s fit that also creates an effortless, oversized look for women. Female model is 5`8" and wearing a size medium.'
+,"MADE TO STAY SOFT - Made with thick, sturdy fleece for extra warmth."
+,"DESIGN DETAILS - Double-needle stitching at the neck and armhole seams for quality and sturdiness, plus a dyed-to-match drawstring at the hood. Ribbed cuffs and hem."],
 product_num_offers:1,
-product_minimum_offer_price:"$32.89",
+product_minimum_offer_price:"$12.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -776,26 +773,24 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B08JGBB9N1",
-product_title:"BALENNZ Athletic Shorts for Men with Pockets and Elastic Waistband Quick Dry Activewear",
-product_price:"$22.98",
-product_original_price:"$43.99",
+asin:"B0C8NT7R47",
+product_title:"Comdecevis Men's Casual Cargo Pants Workout Joggers Stretch Sweatpants Hiking Drawstring Tactical Pants with Multi Pockets",
+product_price:"$19.99",
+product_original_price:"$32.99",
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.2",
 product_num_ratings:29563,
 product_url:"https://www.amazon.com/dp/B08JGBB9N1",
-product_photo:"https://m.media-amazon.com/images/I/61PZ3tbQ+eL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61PZ3tbQ+eL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71bH7j2m8LL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71SQ8FDqnNL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71ODayXQWBL._AC_SL1500_.jpg"],
-about_product:["BOOST PERFORMANCE: We use soft fabric to bring you sports shorts for men that offer just the right balance of softness, breathability, and stretchiness to keep you comfortable throughout your workouts"
-,"10-INCH INSEAM: Whether you're working out at the gym or running on the track, our men's gym shorts have you covered. They are suitable for all your sports and workout activities including gym, cycling, running, basketball, football, tennis and more"
-,"POCKETS ON BOTH SIDES: Thanks to the hand pockets, you can easily carry your wallet, smartphone, and other small accessories when working out or traveling. These mens athletic shorts can be paired up with other clothing to create your own look"
-,"BREATHABLE & QUICK DRYING: Our breathable sports shorts for men wick moisture away from the skin while being gentle and quick-drying so you can workout, train and push your limits while staying comfortable and feeling dry"
-,"GET THE RIGHT FIT: Our men's workout shorts feature an encased elastic waistband which coupled with the inner drawcord makes sure you get the great fit every time. Our shorts stay comfortably in place whether running"],
+product_photo:"https://m.media-amazon.com/images/I/61BkAS5SZZL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/61BkAS5SZZL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/61RQsspg2jL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/61Th4GRWmIL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71cGtfnKuSL._AC_SL1500_.jpg"],
+about_product:["Lightweight Material: These cargo pants for men are made from a lightweight utility polyester fabric that is durable while remaining breathable and comfortable."
+,"Practical Design: Men's hiking pants have 4 large pockets and a drawstring waistband design, which is more comfortable and convenient to wear.Reinforced treatment at the pocket, keep your phone, keys or wallet from falling out when jogging or running."
+,"Drawstring and Straight Leg Design: The mens sweatpants have a straight leg design and a drawstring waistband design, suitable as cargo pants for men, joggers for men, sweatpants for mens, men's hiking pants, relaxed fit sweatpants."],
 product_num_offers:1,
-product_minimum_offer_price:"$22.98",
+product_minimum_offer_price:"$19.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -805,26 +800,25 @@ delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest d
 has_variations:true,
 product_badge:"Limited time deal",
 },{
-asin:"B0777FLXKP",
-product_title:"FZ FANTASTIC ZONE Winter Beanie Hat Scarf Touchscreen Gloves Set for Men and Women, Beanie Gloves Neck Warmer Set with Warm Knit Fleece Lined",
-product_price:"$22.99",
+asin:"B085YVTBPV",
+product_title:"Amazon Essentials mens Fleece Crewneck Sweatshirt (Available in Big & Tall)",
+product_price:"$12.80",
 product_original_price:null,
 currency:"USD",
-product_star_rating:"4.6",
+product_star_rating:"4.5",
 product_num_ratings:11041,
 product_url:"https://www.amazon.com/dp/B0777FLXKP",
-product_photo:"https://m.media-amazon.com/images/I/71c4kOhwp9L._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/71c4kOhwp9L._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81c36g2JujL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71H47hZIzNL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71kazAKtw-L._AC_SL1500_.jpg"],
-about_product:["Warm Fleece linning: Different from most women's and men's beanie, scarf and gloves set, our hat, neck warmer and gloves set has thick soft fleece lining, enjoy extra warmth and protect you in the cold winter."
-,"Unisex&One Size Fits All: We use stretchable materials so that the hat, scarf and gloves can adapt to various head shape, neck size and hands size, whether small head or big head even basketball head. They are easy to wear or take off, combine plenty of stretch and a snug fit, are suitable for most women and men."
-,"High-Sensitive Touchscreen: Great-sensitive conductive material on thumbs, forefingers and middle fingers, you can wear the gloves to touch screen of your smartphone, tablet or other touch screen devices."
-,"Classic Stylish Knitted: Precise knitting mixed yarn fashion beanie hat, scarf and gloves, creating a nice and fashionable look design, matches with any outfits like cardigans, sweaters, tops or other formal and casual winter clothes."
-,"Suit Every Occasion: Wonderful cold weather hat, scarf and gloves set for women and men wearing while skiing, snowboarding, skating, sledding, snowshoeing, camping, hiking or any outdoor winter sports and daily use."],
+product_photo:"https://m.media-amazon.com/images/I/81j8BK9hOSL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/81j8BK9hOSL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/61HNL9KbltL._AC_SL1000_.jpg"
+,"https://m.media-amazon.com/images/I/91iF9PAqXVL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/919jvjR3dfL._AC_SL1500_.jpg"],
+about_product:["REGULAR FIT: Designed with a regular fit, this men's crewneck sweatshirt provides an easy, comfortable fit through the shoulders, chest, and waist"
+,"STAY WARM: Crafted from a soft, brushed-back cotton-polyester blend fleece, this men's sweatshirt keeps you cozy and warm"
+,"CLASSIC STYLE: This crewneck sweatshirt is casual and comfortable"
+,"DURABLE DETAILS: Featuring an athletic ribbed neck, sleeve, and bottom hem, this mens sweatshirt has enhanced stretch and recovery"],
 product_num_offers:1,
-product_minimum_offer_price:"$22.99",
+product_minimum_offer_price:"$12.80",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -835,26 +829,25 @@ has_variations:true,
 product_badge: "",
 },
 {
-asin:"B0CCN9QQ48",
-product_title:"Mylldey Mens Sweater Cardigan Knitted Long Sleeve Men Sweaters Fall",
-product_price:"$27.19",
-product_original_price:"$31.99",
+asin:"B0CD1Z7H6R",
+product_title:"PLEPAN Men's Casual Cargo Pants Drawstring Hiking Pants Workout Tactical Joggers Sweatpants for Men",
+product_price:"$17.99",
+product_original_price:null,
 currency:"USD",
-product_star_rating:"4.4",
+product_star_rating:"4.2",
 product_num_ratings:688,
 product_url:"https://www.amazon.com/dp/B0CCN9QQ48",
-product_photo:"https://m.media-amazon.com/images/I/71TmRAyNnrL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/71TmRAyNnrL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71p056sM5GL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81NGcQLw0eL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81NYh-C48SL._AC_SL1500_.jpg"],
-about_product:["WE CHECK ALL these thick knitted sweaters, its ok, durable, offers you warm and trendy styles. Warm zipper knit sweater for men, perfect for yourself, your friend, your father or boyfriend"
-,"SPECIAL DESIGN for this knitted cardigan sweater is crafted from soft fabrics with 2 side pockets and stretch-knit ribbed cuffs and hem. Black, navy blue, dark green, light grey, brown and offwhite can be chosen as your like"
-,"FULL SIZE Zip men's Long sleeve knit sweater cardigan has a great look and cool fit, not easy to pilling or deform. If you're tired of good sweaters,this cardigan sweater for men is what you need"
-,"SUPER SOFT stretchy fabric, breathable, good skin feeling, comfy to touch and wear, match perfectly with casual shirts and pants which gives it a very casual but upscale look"
-,"US SIZE for these mens sweater please check our size chart (See Product Description) before purchasing to ensure correct sizing. If you can't confirm the size, please contact us. if you get the wrong size, we can offer you ★ exchange or return"],
+product_photo:"https://m.media-amazon.com/images/I/617TbkkZC4L._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/617TbkkZC4L._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/51VCbjlx8ZL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/51Uf2Vl2HnL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71mWxicocNL._AC_SL1500_.jpg"],
+about_product:["Premium Fabric: These cargo pants for men are made from upgraded fabric, lightweight, breathable, durable, will not pilling or fading, keep you comfortable to wear all year round."
+,"Design: Stretchy elastic waist with an adjustibale drawstring, ensuring a comstomized fit whether at casual or outdoor activities. Totally 2 well-designed slant pockets and 2 cargo pockets, convenient to storge your phone, keys, wallet and other essentials."
+,"Casual Relaxed Fit: Crafted a tailored straight-leg design, the mens sweatpants flatter every body types, refining leg lines without being overly tight or baggy, provide maximum ease of movement."
+,"Multiple Occasions: These men's casual work pants pair seamlessly with a wide range of tops. Suitable for various occasions, daily wear, hiking, jogging, office, running, streetwear, hip-hop dancing, dates, basketball, fishing, skates, outdoors. Ideal gifts for your sons, husband, father and yourself."],
 product_num_offers:1,
-product_minimum_offer_price:"$27.19",
+product_minimum_offer_price:"$17.99",
 is_best_seller:false,
 is_amazon_choice:true,
 is_prime:false,
@@ -865,25 +858,25 @@ has_variations:true,
 product_badge:"Overall Pick"
 },
 {
-asin:"B0D4HDRGB7",
-product_title:"JOANOVA Clo Men Casual Classic Raglan Basic Soft Cotton 3/4 Long Sleeve Sports Baseball Jerseys T Shirts",
-product_price:"$18.95",
-product_original_price:null,
+asin:"B0BV241H3F",
+product_title:"COOFANDY Men's Linen Shirts Short Sleeve Casual Shirts Button Down Shirt for Men Beach Summer Wedding Shirt",
+product_price:"$29.99",
+product_original_price:"$34.99",
 currency:"USD",
-product_star_rating:"4.5",
+product_star_rating:"4.3",
 product_num_ratings:32,
 product_url:"https://www.amazon.com/dp/B0D4HDRGB7",
-product_photo:"https://m.media-amazon.com/images/I/816GjYHP2jL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/816GjYHP2jL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/61sm-3ma7gL._AC_SL1250_.jpg"
-,"https://m.media-amazon.com/images/I/61sjnsHwT1L._AC_SL1250_.jpg"
-,"https://m.media-amazon.com/images/I/61f0NaSecFL._AC_SL1250_.jpg"],
-about_product:["This timeless 100% Cotton Crewneck 3/4 T-Shirt is perfect for a variety of leisure and active pursuits, including training, jogging, golfing, baseball, fishing, hiking, work, lounging, and gym sessions, among others."
-,"Double-stitched neckline and hem for enhanced durability. Available in various color combinations to match your favorite baseball team's colors."
-,"Unisex Adult Sizes Small to 3X-Large. Designed in the USA, this shirt boasts an athletic slim fit tailored for those with a passion for fitness. For a more relaxed fit, we suggest ordering one size larger."
-,"Machine Wash Cold, Do Not Dry Clean, Tumble Dry Low With Care."],
+product_photo:"https://m.media-amazon.com/images/I/81+oQBvBR-L._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/81+oQBvBR-L._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/817w70GDTLL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81AGpEqaF0L._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81HWhiRRxIL._AC_SL1500_.jpg"],
+about_product:["COOFANDY LINEN SHIRT --- Mens Casual Button Down shirt is made of high quality cotton linen fabric. Feature with Breathable, Lightweight, Skin-friendly, which can resistant shrink, provide you feeling cool and comfotable all day"
+,"CASUAL & FASHION --- Mens Casual Linen Shirts comes with button-down closure, short sleeve, adjustable cuff, silm fit, solid color. Casual Beach Style Design to make you feel better about this summer"
+,"MENS SUMMER OUTFIT --- Mens Summer Shirts Short Sleeve is great to match with beach shorts, solid t-shirts, casual pants, casual shorts. Pair with shorts, sunglasses,a hat, and canvas shoes for your perfect vacation style on the beach"
+,"OCCASION --- Mens Cotton Linen Shirts For Beach suitable for beach, yoga, vacation, informal business, party, holiday, dating, wedding, travel, streetwear or any casual daily wear. Great for Summer, Spring, bring this Linen Button Down Shirts to Enjoy your Leisure Time"],
 product_num_offers:1,
-product_minimum_offer_price:"$18.95",
+product_minimum_offer_price:"$29.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -894,23 +887,24 @@ has_variations:true,
 product_badge:"Overall Pick"
 },
 {
-asin:"B0CKZ4ZWYG",
-product_title:"SINOPHANT High Waisted Leggings with Pockets Women, Full Length Capri Buttery Soft Stretchy Yoga Pants OEKO-TEX STANDARD 100",
+asin:"B0F297WN7L",
+product_title:"AUTOMET Womens V Neck Long Sleeve Shirt Fall Fashion Tops Tunic Dressy Casual Sweater Clothes Cute Trendy Work Outfits 2025",
 product_price:"$7.99",
-product_original_price:"$9.99",
+product_original_price:"$14.99",
 currency:"USD",
-product_star_rating:"4.3",
+product_star_rating:"4.4",
 product_num_ratings:5633,
 product_url:"https://www.amazon.com/dp/B0CKZ4ZWYG",
-product_photo:"https://m.media-amazon.com/images/I/61L7eBwEtCL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61L7eBwEtCL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/71jbEyc9nfL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/71N5VoRpYvL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/71geGCu4WSL._AC_SL1500_.jpg"],
-about_product:["SUPER STRETCHY LEGGINGS & TROUSERS: Our leggings fit any body shape, whether you have big thighs or a petite figure; They are incredibly stretchy, ensuring a perfect fit and attractive look"
-,"SUPER SOFT & OPAQUE MATERIAL: Made from buttery soft peachskin fabric, our leggings are durable, fade-resistant, and won't shrink in the dryer; The breathable material feels like a second skin and provides just the right thickness, ensuring they are not see-through during movement"
-,"TUMMY CONTROL & SQUAT-PROOF: Featuring a soft high waist compression band, our leggings flatten your tummy and accentuate your waistline, giving you an hourglass silhouette; They provide full coverage and stay breathable without sliding down or folding over"
-,"CARE TIPS: Please wash them with similar colors, MACHINE WASH in cold water, do not bleach, and do not iron"],
+product_photo:"https://m.media-amazon.com/images/I/816yw+HdyTL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/816yw+HdyTL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81kgb4-zPxL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71zcXJqP8IL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71uxm+5A4sL._AC_SL1500_.jpg"],
+about_product:["Stylish V-Neck Design: The V-neckline is a classic and elegant choice, suitable for both dressy and casual occasions. It adds sophistication to outfit, whether you're heading to a business meeting or a casual brunch"
+,"Long Sleeve for Cozy Warmth: The long sleeves provide ample coverage and warmth in fall. They fit comfortably without being tight, adding a stylish touch to your look"
+,"Loose Fit for Comfort and Versatility: The loose fit ensures comfort and ease of movement, suitable for various body types. It gives the sweater a casual vibe and makes it versatile for dressing up or down"
+,"Soft and Comfortable Fabrics: Made with lightweight and breathable materials, this sweater offers comfort and ease of movement"
+,"Versatile Dressy and Casual Wear: This sweater is versatile. It can be dressed up with a skirt and heels or paired with jeans and boots. Its V-neck, long sleeves, and loose fit make it ideal for various occasion"],
 product_num_offers:1,
 product_minimum_offer_price:"$7.99",
 is_best_seller:false,
@@ -922,26 +916,24 @@ delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest d
 has_variations:true,
 product_badge:"Overall Pick"
 },{
-asin:"B09P1GB319",
-product_title:"CRZ YOGA Butterluxe High Waisted Lounge Legging - Buttery Soft Workout Yoga Pants for Women",
-product_price:"$32.00",
-product_original_price:null,
+asin:"B0CW2Q9SKT",
+product_title:"Bofell Womens Fashion Tops Hoodies for Women Pullover Oversized Sweatshirts Long SLeeve Shirts Loose Fit",
+product_price:"$14.99",
+product_original_price:"$23.99",
 currency:"USD",
 product_star_rating:"4.6",
 product_num_ratings:14544,
 product_url:"https://www.amazon.com/dp/B09P1GB319",
-product_photo:"https://m.media-amazon.com/images/I/61Isb40O6wL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61Isb40O6wL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/61KWDwU4cNL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/61DyOlEJOYL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71g+qEaZ3nL._AC_SL1500_.jpg"],
-about_product:["Designed for yoga or lounge"
-,"Butterluxe fabric features extremely soft and ultra stretchy, engineered for luxurious comfort. Very gentle compression"
-,"High Rise, 25 inches, 7/8 length intended to sit above ankle"
-,"High rise design holds everything in place, provides more coverage"
-,"Seamless waistband and squat proof"],
+product_photo:"https://m.media-amazon.com/images/I/81HP4V7l0jL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/81HP4V7l0jL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/913ysMzcxYL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71KJu5JQVlL._AC_SL1280_.jpg"
+,"https://m.media-amazon.com/images/I/71-BD0tnEvL._AC_SL1280_.jpg"],
+about_product:["【Plaid】-Please note that the plaid printing is random position, due to different lighting problems, there may be some differences with the picture effect, you can refer to the buyer's comments and opinions when purchasing."
+,"【Occasion】- Suitable for casual, party, work, date, school, sports, vacation, streetwear or casual everyday wear, it's a great gift idea for holidays. You can go with almost anything for any occasion."
+,"【Very in Style Design】- Very feminine, long-sleeved shirt! V neck design makes you more fashionable and charming. The back of the shirt is longer than the front cover butt, so it looks nice with leggings or jeans."],
 product_num_offers:1,
-product_minimum_offer_price:"$32.00",
+product_minimum_offer_price:"$14.99",
 is_best_seller:false,
 is_amazon_choice:false,
 is_prime:false,
@@ -951,24 +943,24 @@ delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest d
 has_variations:true,
 },
 {
-asin:"B0F59JLRT6",
-product_title:"PRETTYGARDEN Women Long Sleeve Shirts 2025 Fall Crop Going Out Tops Casual Boat Neck Bell Sleeve Ribbed Ruched Y2K Clothes OEKO-TEX STANDARD 100",
-product_price:"$9.87",
-product_original_price:"$14.99",
+asin:"B0FQBX5SB8",
+product_title:"LILLUSORY Winter Coats for Women Fashion Cropped Faux Fur Zip Up Jackets 2025 Shaggy Fluffy Fall Warm Outerwear with Pockets",
+product_price:"45.99",
+product_original_price:"$89.99",
 currency:"USD",
 product_star_rating:"4.2",
 product_num_ratings:671,
 product_url:"https://www.amazon.com/dp/B0F59JLRT6",
-product_photo:"https://m.media-amazon.com/images/I/61Jg4BR4nVL._AC_UL960_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61Jg4BR4nVL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81eZdHEoHhL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81QbqlosTdL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81Muy29V7wL._AC_SL1500_.jpg"],
-about_product:["Size: XS=US 2-4, S=US 4-6, M=US 8-10, L=US 12-14, XL=US 16-18, XXL=US 20. Long sleeve shirts for women is made of 92% viscose and 8% elastane. The material is High-stretch, comfortable, soft, lightweight, breathable, skin-friendly"
-,"Features: Boat neck tops for women, y2k tops, ribbed knit fitted casual tees, plain T-shirts for women. Bell sleeve design makes it look chic and elegant, suitable for fall, winter and spring"
-,"Occasions: Tops for women trendy are great for many occasions such as date, work, school, daily outing, streetwear, friend gathering, casual weekends, vacation, travel, etc"
-,"Match: Going out tops for women can easily match with jeans, leather skirt, shorts, sweatpants, leggings, cargo pants. Also can wear as a undershirt and match with casual coat or jacket. Creat a chic and stylish daily look"
-,"Washing Care: Machine wash with a laundry bag recommended or hand wash in cold water do not bleach suggest hang or line dry"],
+product_photo:"https://m.media-amazon.com/images/I/71owXF8wOPL._AC_SL1500_.jpg",
+product_photos:["https://m.media-amazon.com/images/I/71owXF8wOPL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/7141WVbNOfL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71Gk2tBHvPL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/71a7o+1vRoL._AC_SL1500_.jpg"],
+about_product:["Fabric: Made of 100% polyester, skin-friendly, soft and comfortable"
+,"Fashion Designs: Women's casual faux fur coat"
+,"Occasions: Suit for casual wear, school, daily life and outgoing"
+,"Matching: Suitable for everyday wear with casual pants or bags, etc"
+,"Size: Please refer to size chart for details before purchase which we provide in our pictures"],
 product_num_offers:1,
 product_minimum_offer_price:"$9.87",
 is_best_seller:false,
@@ -981,27 +973,25 @@ has_variations:true,
 product_badge:"Limited time deal"
 },
 {
-asin:"B0F9SW7V12",
-product_title:"Trendy Queen Women 2 Piece Matching Lounge Set Long Sleeve Slightly Crop Top Wide Leg Pants Casual Sweatsuit OEKO-TEX STANDARD 100",
-product_price:"$39.98",
-product_original_price:null,
+asin:"B0F9DWDCDJ",
+product_title:"WIHOLL Long Sleeve Shirts for Women Fall Outfits V Neck T Shirts Button Down Tunic Tops Fashion Clothing",
+product_price:"9.99",
+product_original_price:"$19.99",
 currency:"USD",
 product_star_rating:"4.3",
 product_num_ratings:412,
 product_url:"https://www.amazon.com/dp/B0F9SW7V12",
-product_photo:"https://m.media-amazon.com/images/I/61icMXLgUGL._AC_UL960_FMwebp_QL65_.jpg",
+product_photo:"https://m.media-amazon.com/images/I/813u1vIbbnL._AC_SL1500_.jpg",
 product_photos:[
-"https://m.media-amazon.com/images/I/61icMXLgUGL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/61ebs+fu1ZL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/61e8RpDvIrL._AC_SL1500_.jpg",
-"https://m.media-amazon.com/images/I/61a3+pJpBOL._AC_SL1500_.jpg"
+"https://m.media-amazon.com/images/I/813u1vIbbnL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81+LJzBQWHL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81Y4KyV8WoL._AC_SL1500_.jpg"
+,"https://m.media-amazon.com/images/I/81ONn5EgZiL._AC_SL1500_.jpg"
 ],
 about_product:[
-"Material & Quality: Dive into the comfort of our lounge set, crafted from soft Spandex blend. This fabric is not only kind to your skin but also breathable, ensuring you stay cozy all year round.",
-"Design & Style: With a sleek crop top and wide-leg pants, this set is designed for those who love a mix of style and relaxation. The side ruching adds a touch of elegance, while the drawstring waist on the pants guarantees a comfortable fit that moves with you.",
-"Versatile Styling for Any Event: This set is your new go-to for any occasion. It is a great choice for a casual day of shopping—just throw on some trendy sunglasses and you're good to go. Swap to sneakers for a gym session or a day of exploring. Perfect for travel too—grab a wide-brimmed hat and a large tote for a practical yet stylish airport outfit. Add some simple accessories like a statement necklace, bangles, or earrings to elevate your look for everyday errands or special events.",
-"MACHINE WASH COLD, TUMBLE DRY LOW: To maintain your apparel's vibrant color we recommend machine washing with laundry bag on cold.",
-"Size: Please Refer To Size Chart For Details Before Purchase."
+"Great Features: women's clothing,long sleeve shirts for women, womens fall fashion 2025,tunics or tops to wear with leggings,plus size spring clothes for women,business casual outfits for women"
+,"Enhance your wardrobe with our Elegant V-Neck Long Sleeve Top, featuring a flattering V-neckline that elongates the neck and creates a slimming effect, Adding a touch of sophistication, decorative buttons at the center front provide a stylish accent, elevating the overall look of this versatile piece. Whether dressed up or down, this top is designed to impress, making it an essential addition to any collection"
+,"This long sleeve tops is perfect for any day. It can be worn alone for a casual and chic look. Or pair it with a jacket or coat for a more stylish and warm look. Soft fabric, great fit, and versatile."
 ],
 product_num_offers:1,
 product_minimum_offer_price:"$39.98",
@@ -1380,11 +1370,11 @@ currency:"USD",
 product_star_rating:"4.8",
 product_num_ratings:11843,
 product_url:"https://www.amazon.com/dp/B0DZ75TN5F",
-product_photo:"https://m.media-amazon.com/images/I/61aPY8odPSL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61aPY8odPSL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81yW4V07UbL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71HKaQiRUyL._AC_SL1200_.jpg"
-,"https://m.media-amazon.com/images/I/812Nj+IkCIL._AC_SL1500_.jpg"],
+product_photo:"https://media.istockphoto.com/id/1319361592/photo/ipad-pro-11-inch-2021-model-with-apple-m1-chip-on-a-desk-with-magic-keyboard-and-apple-pencil.jpg?s=612x612&w=0&k=20&c=nmAo8mO8JpG84-5x3zbvAS3edf9D9Bro64kOrUtQgZ8=",
+product_photos:["https://media.istockphoto.com/id/1319361592/photo/ipad-pro-11-inch-2021-model-with-apple-m1-chip-on-a-desk-with-magic-keyboard-and-apple-pencil.jpg?s=612x612&w=0&k=20&c=nmAo8mO8JpG84-5x3zbvAS3edf9D9Bro64kOrUtQgZ8="
+,"https://media.istockphoto.com/id/1319361593/photo/ipad-pro-11-inch-2021-model-with-apple-m1-chip-on-a-desk-with-magic-keyboard-and-apple-pencil.jpg?s=612x612&w=0&k=20&c=3MS8UOZukx06lwlm4KrTymHDqOTkNCtXBShDsoom0nc="
+,"https://media.istockphoto.com/id/1323415169/photo/the-ipad-air-2020-tablet-in-black-color-lies-on-a-branded-box-on-a-white-isolated-background.jpg?s=612x612&w=0&k=20&c=QYjrjFUzQYsUj0UREU4rq0n6kvfgf9cGAIsAqcc6wSE="
+,"https://media.istockphoto.com/id/1323349407/photo/the-ipad-air-2020-tablet-in-black-color-lies-on-a-branded-box-on-a-white-isolated-background.jpg?s=612x612&w=0&k=20&c=beZYMhXpiLMu1q9S94OdV6Xg1Z_qP90YphuPGFLsxGY="],
 about_product:["WHY IPAD — The 11-inch iPad is now more capable than ever with the superfast A16 chip, a stunning Liquid Retina display, advanced cameras, fast Wi-Fi, USB-C connector, and four gorgeous colors.* iPad delivers a powerful way to create, stay connected, and get things done."
 ,"PERFORMANCE AND STORAGE — The superfast A16 chip delivers a boost in performance for your favorite activities. And with all-day battery life, iPad is perfect for playing immersive games and editing photos and videos.* Storage starts at 128GB and goes up to 512GB.*"
 ,"11-INCH LIQUID RETINA DISPLAY — The gorgeous Liquid Retina display is an amazing way to watch movies or draw your next masterpiece.* True Tone adjusts the display to the color temperature of the room to make viewing comfortable in any light."],
@@ -1431,76 +1421,26 @@ delivery:"FREE delivery Tue, Nov 4Or fastest delivery Tomorrow, Oct 31",
 has_variations:true,
 product_badge:"Limited time deal"
 },{
-asin:"B0FTGM4KGT",
-product_title:"2 Gumstick Batteries and Charger for Sony NC-5WM NC-6WM NH-9WM NH-10WM NH-14WM 1-528-231-11 WM-701C WM-EX921 D-E888 D-E900 D-E905 D-E990 D-E999 WM-RX707 WM-F100 WM-FX675 Player",
-product_price:"$23.99",
+asin:"B09V3GZD32",
+product_title:"Apple Studio Display - Standard Glass - Tilt-Adjustable Stand",
+product_price:"1,481.16",
 product_original_price:null,
 currency:"USD",
-product_star_rating:'4.5',
-product_num_ratings:0,
-product_url:"https://www.amazon.com/dp/B0FTGM4KGT",
-product_photo:"https://m.media-amazon.com/images/I/81iYpRL03cL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/81iYpRL03cL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71GWA05b9qL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71Tphud-sSL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71cK50hTssL._AC_SL1500_.jpg"],
-about_product:['Milestock Replacement – 2 Batteries and Charger; Battery Specification: Type: Ni-MH; Voltage: 1.2V; Capacity: 1400mAh; Battery Dimensions: 2.6" X 0.7" X 0.24" (67 x 17 x 6mm). Charger Specifications: Input: DC 5V / 500mA (Micro USB port), Output: DC 1.48V / 250mA.'
-,"Compatible with Sony NC-5WM NC-6WM NH-9WM NH-9WM(N) NH-10WM NH-14WM NH-14WM(A) 1-528-231-11 D-777 D-E01 D-E888 D-E900 D-E905 D-E990 D-E999 D-EJ01 D-EJ825 D-EJ885 D-EJ915 D-EJ925 D-EJ955 D-EJ985 D-EJ1000 D-EJ2000 D-NE1 D-NE9 D-NE10 D-NE20 D-NE20LS D-NE830 D-NE830LS D-NE900 D-NE920 MZ-E25 MZ-E30 MZ-E33 MZ-E35 MZ-E900 MZ-E909 MZ-E520 MZ-EP11 MZ-M10 MZ-M100 MZ-N1 MZ-N710 MZ-N910 MZ-NF810 MZ-NF810CK MZ-NH900 MZ-R55 MZ-R90 MZ-R91 MZ-R900 MZ-R900DPC MZ-R900PC MZ-R909 MZ-RH10 MZ-RH910"
-,"NW-MS9 NW-MS11 TCM-80V WM-701C WM-EX5 WM-EX20 WM-EX190 WM-EX511 WM-EX610 WM-EX612 WM-EX615 WM-EX618 WM-EX622 WM-EX670 WM-EX672 WM-EX900 WM-EX910 WM-EX921 WM-EX2000 WM-F100 WM-FX675 WM-GX674 WM-RX707"],
-product_num_offers:1,
-product_minimum_offer_price:"$23.99",
-is_best_seller:false,
-is_amazon_choice:false,
-is_prime:false,
-climate_pledge_friendly:false,
-sales_volume:"New on Amazon in past month",
-delivery:"FREE delivery Nov 13 - 21 on $35 of items shipped by AmazonOr fastest delivery Nov 13 - 18",
-has_variations:false,
-product_badge: "",
-},{
-asin:"B00008BFZH",
-product_title:"Snap Circuits Jr. SC-100 Electronics Exploration Kit, Over 100 Projects, Full Color Project Manual, 28 Parts, STEM Educational Toy for Kids 8 +",
-product_price:"$26.99",
-product_original_price:"$32.99",
-currency:"USD",
-product_star_rating:"4.8",
-product_num_ratings:28336,
-product_url:"https://www.amazon.com/dp/B00008BFZH",
-product_photo:"https://m.media-amazon.com/images/I/91THy3rMlCL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61ll-wqCZdL._AC_SL1200_.jpg"
-,"https://m.media-amazon.com/images/I/61m8rYczkhL._AC_SL1000_.jpg"
-,"https://m.media-amazon.com/images/I/51GPSZIdFYL._AC_SL1000_.jpg"
-,"https://m.media-amazon.com/images/I/71oFkaLK+wL._AC_SL1500_.jpg"],
-about_product:["After-sales service : pxton walkie talkies, provide lifetime customer service. If you have any problems, please tell us through the Amazon platform,our professional team will solve your after-sales problems as soon as possible."
-,"Diversified functions : FCC ID: 2AX68PX-888S, 16 preset channels can be selected by rotating the knob on the 2 Way Radios to select any channel within the frequency range; you can program 50 CTCSS audio and 105 CDCSS audio on each programmed channel, The Two-Way Radios has the functions of VOX voice control, scanning, low battery alarm and night flashlight,etc;package contains (walkie talkie, battery pack, Charger, belt clip, hand strap, Earpieces) X 2 and user manual."
-,"Long-Range communication : Walkie Talkies offer the greatest range in open, unobstructed areas, such as rural areas, suburbs, and the seaside. In towns and cities, range may be limited by obstacles. Actual range depends on the current obstruction level."],
-product_num_offers:4,
-product_minimum_offer_price:"$15.00",
-is_best_seller:false,
-is_amazon_choice:false,
-is_prime:false,
-climate_pledge_friendly:false,
-sales_volume:"9K+ bought in past month",
-delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest delivery Tomorrow, Oct 31",
-has_variations:false,
-product_badge: "",
-},{
-asin:"B08HK5SXH1",
-product_title:"pxton Walkie Talkies Rechargeable Long Range Two-Way Radios with Earpieces,2-Way Radios UHF Handheld Transceiver Walky Talky with Flashlight Li-ion Battery and Charger（2 Pack）",
-product_price:"$20.00",
-product_original_price:"$26.99",
-currency:"USD",
-product_star_rating:"4.5",
+product_star_rating:"4.6",
 product_num_ratings:5906,
 product_url:"https://www.amazon.com/dp/B08HK5SXH1",
-product_photo:"https://m.media-amazon.com/images/I/61ll-wqCZdL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61ll-wqCZdL._AC_SL1200_.jpg"
-,"https://m.media-amazon.com/images/I/61m8rYczkhL._AC_SL1000_.jpg"
-,"https://m.media-amazon.com/images/I/51GPSZIdFYL._AC_SL1000_.jpg"
-,"https://m.media-amazon.com/images/I/71oFkaLK+wL._AC_SL1500_.jpg"],
-about_product:["After-sales service : pxton walkie talkies, provide lifetime customer service. If you have any problems, please tell us through the Amazon platform,our professional team will solve your after-sales problems as soon as possible."
-,"Diversified functions : FCC ID: 2AX68PX-888S, 16 preset channels can be selected by rotating the knob on the 2 Way Radios to select any channel within the frequency range; you can program 50 CTCSS audio and 105 CDCSS audio on each programmed channel, The Two-Way Radios has the functions of VOX voice control, scanning, low battery alarm and night flashlight,etc;package contains (walkie talkie, battery pack, Charger, belt clip, hand strap, Earpieces) X 2 and user manual."
-,"Long-Range communication : Walkie Talkies offer the greatest range in open, unobstructed areas, such as rural areas, suburbs, and the seaside. In towns and cities, range may be limited by obstacles. Actual range depends on the current obstruction level."],
+product_photo:"https://media.istockphoto.com/id/1002133054/photo/keyboard-mouse-and-computer-desktop-on-wooden-desk-with-lamp-in-work-area-interior-real-photo.jpg?s=612x612&w=0&k=20&c=7TD9Rvv70jMjZwkMlBB3UjC4CcbC39dB8C3v_JIh1iw=",
+product_photos:["https://media.istockphoto.com/id/1002133054/photo/keyboard-mouse-and-computer-desktop-on-wooden-desk-with-lamp-in-work-area-interior-real-photo.jpg?s=612x612&w=0&k=20&c=7TD9Rvv70jMjZwkMlBB3UjC4CcbC39dB8C3v_JIh1iw="
+,"https://media.istockphoto.com/id/1218501997/photo/computer-with-blank-white-screen-on-wooden-desk-chair-and-lamp-mockup-3d-rendering.jpg?s=612x612&w=0&k=20&c=iN_PDi-sjt7DrRohrheLfMYwYc08_8lwuBw-txwVcwQ="
+,"https://media.istockphoto.com/id/905920938/photo/modern-clean-workspace-mockup-with-blank-screen-desktop-computer-and-office-supplies.jpg?s=612x612&w=0&k=20&c=6Ps44YuVQFTeCjvFw7l7avxUPkI9fa8DJJla7QJPvZ4="
+,"https://media.istockphoto.com/id/931683114/photo/loft-workspace-creative-hipster-desktop-with-blank-white-computer-screen-and-supplies-mock-up.jpg?s=612x612&w=0&k=20&c=D4e1GJU_Zb8YmAHq-V0P5zT5XzASLWNT6V7mE1ojNBU="],
+about_product:["Immersive 27-inch 5K Retina display with 600 nits of brightness, support for one billion colors, and P3 wide color"
+,"12MP Ultra Wide camera with Center Stage for more engaging video calls"
+,"Studio-quality three-mic array for crystal-clear calls and voice recordings"
+,"Six-speaker sound system with Spatial Audio for an unbelievable listening experience"
+,"One Thunderbolt 3 port, three USB-C ports"
+,"96W of power delivery to charge your Mac notebook"
+,"Configurable stand option: Tilt-Adjustable Stand"],
 product_num_offers:1,
 product_minimum_offer_price:"$20.00",
 is_best_seller:false,
@@ -1521,9 +1461,9 @@ currency:"USD",
 product_star_rating:"4.5",
 product_num_ratings:28189,
 product_url:"https://www.amazon.com/dp/B0DGHMNQ5Z",
-product_photo:"https://m.media-amazon.com/images/I/61iBtxCUabL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61iBtxCUabL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/51ppBwqC4xL._AC_SL1500_.jpg"
+product_photo:"https://media.istockphoto.com/id/1366647237/photo/airpods-3-generations-on-a-white-background.jpg?s=612x612&w=0&k=20&c=y6iFJKYrte7pWpssX_GPzjI610cHmk_pUpOaPC-hxUs=",
+product_photos:["https://media.istockphoto.com/id/1366647237/photo/airpods-3-generations-on-a-white-background.jpg?s=612x612&w=0&k=20&c=y6iFJKYrte7pWpssX_GPzjI610cHmk_pUpOaPC-hxUs="
+,"https://media.istockphoto.com/id/1366646879/photo/airpods-3-generations-on-a-white-background.jpg?s=612x612&w=0&k=20&c=SedSeq2Z34gQWYD9b_uemgXosRe6_QzMl9L2RvLTB48="
 ,"https://m.media-amazon.com/images/I/71c1ABI5GAL._AC_SL1500_.jpg"
 ,"https://m.media-amazon.com/images/I/61E7pA3mgcL._AC_SL1500_.jpg"],
 about_product:["REBUILT FOR COMFORT — AirPods 4 have been redesigned for exceptional all-day comfort and greater stability. With a refined contour, shorter stem, and quick-press controls for music or calls."
@@ -1549,8 +1489,8 @@ currency:"USD",
 product_star_rating:"4.4",
 product_num_ratings:1398,
 product_url:"https://www.amazon.com/dp/B0FQFB8FMG",
-product_photo:"https://m.media-amazon.com/images/I/61solmQSSlL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/61solmQSSlL._AC_SL1500_.jpg"
+product_photo:"https://media.istockphoto.com/id/1366647017/photo/airpods-3-generations-on-a-black-background.jpg?s=612x612&w=0&k=20&c=Yon8AEJkTFMwko65OVLmqYj8ZL20VpMpaNNzW5RHlD4=",
+product_photos:["https://media.istockphoto.com/id/1366647017/photo/airpods-3-generations-on-a-black-background.jpg?s=612x612&w=0&k=20&c=Yon8AEJkTFMwko65OVLmqYj8ZL20VpMpaNNzW5RHlD4="
 ,"https://m.media-amazon.com/images/I/71dt0UurPZL._AC_SL1500_.jpg"
 ,"https://m.media-amazon.com/images/I/61pH6X22khL._AC_SL1500_.jpg"
 ,"https://m.media-amazon.com/images/I/714cmrFzdWL._AC_SL1500_.jpg"],
@@ -1565,6 +1505,63 @@ is_prime:false,
 climate_pledge_friendly:false,
 sales_volume:"10K+ bought in past month",
 delivery:"FREE delivery Tue, Nov 4Or fastest delivery Tomorrow, Oct 31",
+has_variations:false,
+product_badge: "",
+},
+{
+asin:"B0DZD9S5GC",
+product_title:"Apple 2025 MacBook Air 13-inch Laptop with M4 chip: Built for Apple Intelligence, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 256GB SSD Storage, 12MP Center Stage Camera, Touch ID; Midnight EPEAT",
+product_price:"$799.00",
+product_original_price:"$999.00",
+currency:"USD",
+product_star_rating:'4.8',
+product_num_ratings:0,
+product_url:"https://www.amazon.com/dp/B0FTGM4KGT",
+product_photo:"https://media.istockphoto.com/id/2211996735/photo/unboxing-new-macbook-air-15-inch-with-m4-chip-in-midnight-color.jpg?s=612x612&w=0&k=20&c=8mr3eBD6dFTzEA7P3ljBXrDXX_qalOv8Wxb6Pp6tffA=",
+product_photos:["https://media.istockphoto.com/id/2211996735/photo/unboxing-new-macbook-air-15-inch-with-m4-chip-in-midnight-color.jpg?s=612x612&w=0&k=20&c=8mr3eBD6dFTzEA7P3ljBXrDXX_qalOv8Wxb6Pp6tffA="
+,"https://media.istockphoto.com/id/2213310072/photo/apple-logo-on-laptop-computer-unboxing-new-macbook-air-15-inch-with-m4-chip-in-midnight-color.jpg?s=612x612&w=0&k=20&c=xPTa-3P31-d-qFhccHs-J0fqHsaNjsvubbb7wjqReEM="
+,"https://media.istockphoto.com/id/2210866002/photo/macbook-air-laptop-with-m4-chip-and-visible-apple-logo-in-midnight-color-placed-on-wooden.jpg?s=612x612&w=0&k=20&c=SZET543DeuEjcrSb-RJfmXUoskwx_HXJvncBGjNtxU4="
+,"https://media.istockphoto.com/id/2211996759/photo/woman-with-apple-laptop-macbook-air-with-m4-chip-is-walking-outside-of-office-building.jpg?s=612x612&w=0&k=20&c=HF8kGBn5mytQbFe2JGLwRCJzCBqCSC1VHTfTw3I7BaU="],
+about_product:["SPEED OF LIGHTNESS — MacBook Air with the M4 chip lets you blaze through work and play. With Apple Intelligence,* up to 18 hours of battery life,* and an incredibly portable design, you can take on anything, anywhere."
+,"SUPERCHARGED BY M4 — The Apple M4 chip brings even more speed and fluidity to everything you do, like working between multiple apps, editing videos, or playing graphically demanding games."
+,"BUILT FOR APPLE INTELLIGENCE — Apple Intelligence is the personal intelligence system that helps you write, express yourself, and get things done effortlessly. With groundbreaking privacy protections, it gives you peace of mind that no one else can access your data — not even Apple.*"
+,"UP TO 18 HOURS OF BATTERY LIFE — MacBook Air delivers the same incredible performance whether it’s running on battery or plugged in.*"
+,"A BRILLIANT DISPLAY — The 13.6-inch Liquid Retina display supports 1 billion colors.* Photos and videos pop with rich contrast and sharp detail, and text appears supercrisp."],
+product_num_offers:1,
+product_minimum_offer_price:"$739.71",
+is_best_seller:false,
+is_amazon_choice:false,
+is_prime:false,
+climate_pledge_friendly:false,
+sales_volume:"New on Amazon in past month",
+delivery:"FREE delivery Nov 13 - 21 on $35 of items shipped by AmazonOr fastest delivery Nov 13 - 18",
+has_variations:false,
+product_badge: "",
+},{
+asin:"B0CL5KNB9M",
+product_title:"PlayStation®5 Digital Edition (slim)",
+product_price:"499.00",
+product_original_price:null,
+currency:"USD",
+product_star_rating:"4.7",
+product_num_ratings:28336,
+product_url:"https://www.amazon.com/dp/B00008BFZH",
+product_photo:"https://media.istockphoto.com/id/1408099652/photo/xbox.jpg?s=612x612&w=0&k=20&c=U35tDYndjlTUebitLvkqE1_xbzCihjRhlGaE9mmD7ck=",
+product_photos:["https://media.istockphoto.com/id/1408099652/photo/xbox.jpg?s=612x612&w=0&k=20&c=U35tDYndjlTUebitLvkqE1_xbzCihjRhlGaE9mmD7ck="
+,"https://media.istockphoto.com/id/1450619405/photo/playstation-5.jpg?s=612x612&w=0&k=20&c=8pp838jPPNQIZxpW24gs_BnltpX8aQ5FcZCiBZbY4Xc="
+,"https://media.istockphoto.com/id/1287494062/photo/sony-playstation-5-console-and-games.jpg?s=612x612&w=0&k=20&c=q2PDoNGp-c-SBPpxa7twzgjVquCJMynlwHlpQztzteo="
+,"https://media.istockphoto.com/id/1287266528/photo/sony-playstation-5-gift-edition.jpg?s=612x612&w=0&k=20&c=O_CC9-P_f5d369_nbriFv81E9pY58xwn2itSS-v9xiE="],
+about_product:["Model Number CFI-2000"
+,"Includes DualSense Wireless Controller, 1TB SSD, 2 Horizontal Stand Feet, HDMI Cable, AC power cord, USB cable, printed materials, ASTRO’s PLAYROOM (Pre-installed game)"
+,"Vertical Stand sold seperately"],
+product_num_offers:4,
+product_minimum_offer_price:"$15.00",
+is_best_seller:false,
+is_amazon_choice:false,
+is_prime:false,
+climate_pledge_friendly:false,
+sales_volume:"9K+ bought in past month",
+delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest delivery Tomorrow, Oct 31",
 has_variations:false,
 product_badge: "",
 },{

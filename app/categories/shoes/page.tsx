@@ -1,6 +1,6 @@
 'use client'
 import { Button } from '@/components/ui/button';
-import { AllProducts, Item  } from '@/types';
+import { AllProducts } from '@/types';
 import { shoesCategory } from '@/utils';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
@@ -50,7 +50,7 @@ const page = () => {
     <>
     <div className="mx-auto px-7 py-36 bg-slate-50 dark:bg-gray-900 transition-colors duration-300">
       <h1 className="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-900 dark:text-white animate-fade-in-up">Shoes Collection</h1>
-       <div className="w-24 h-1 bg-linear-to-r from-blue-500 to-purple-600 mx-auto mb-8 rounded-full"></div>
+       <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-green-600 mx-auto mb-8 rounded-full"></div>
        <div className=" flex pt-28 md:pt-16 pb-12 text-white animate-fade-in-up ">
                       <div className="bg-cyan-600 p-4 md:p-0 flex flex-col md:flex-row justify-evenly flex-1 rounded-3xl relative animate-fade-in-up">
                                  <div className='w-[300px] h-[200px] pt-32 relative'>      
@@ -59,7 +59,7 @@ const page = () => {
                     <div className='pt-8 flex flex-col w-[75%] md:w-[50%]'>
                          <h3 className="text-2xl md:text-4xl font-bold">Free-Spirited Fashion</h3>
                         <p className='py-3'>Get Street Style Savvy with our edgy and trendy clothing.</p>
-                          <Button className='relative z-2 md:w-[40%] w-[70%] bg-green-50 text-cyan-600 dark:text-cyan-600'> EXPLORE NOW</Button>
+                          <Button variant="destructive" className='relative z-2 md:w-[40%] w-[70%] bg-green-50 text-cyan-600 dark:text-cyan-600'> EXPLORE NOW</Button>
        
                     </div>
               
