@@ -1595,33 +1595,7 @@ has_variations:false,
 product_badge:"Limited time deal",
 },
 {
-asin:"B0DFCJWRPG",
-product_title:"SIMREX Drone With Camera 1080P for Kids And Adults, RC Quadcopter with Altitude Hold, Mini Drone With One Key Start, Waypoint Fly, Headless Mode, 3D Flip, 3 Speeds, Remote Control Drone for Beginners",
-product_price:"$49.99",
-product_original_price:"$69.99",
-currency:"USD",
-product_star_rating:"4.7",
-product_num_ratings:5269,
-product_url:"https://www.amazon.com/dp/B0D1BZJSX4",
-product_photo:"https://m.media-amazon.com/images/I/71sfGvhRPCL._AC_UY654_FMwebp_QL65_.jpg",
-product_photos:["https://m.media-amazon.com/images/I/71sfGvhRPCL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/71-7GKy4kfL._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/81kuTzMZ11L._AC_SL1500_.jpg"
-,"https://m.media-amazon.com/images/I/816+pseYWdL._AC_SL1500_.jpg"],
-about_product:["[Foldable and Portable Design]: SIMREX X800 mini drone is light, equipped with a 1080P camera, adjustable 90 lens, and weighs only 96g. It is fashionable and lightweight, and it is convenient for you to carry with you. It is equipped with RGB lights, so you don't have to worry about flying at night, and it can assist you with wonderful images anytime and anywhere!"
-,"[Altitude Hold & Optical Flow Positioning] The altitude hold function can keep the drone hovering at a fixed height to help you get wonderful videos and photos. In addition, the drone also uses optical flow positioning technology, Hovering accurately in any position by the Optical Positioning camera, Friendly to beginners, which is very suitable for beginner players."
-,"[One Key Start/Landing] Our remote-controlled drone has a one-key start/landing button, which can be easily and conveniently controlled, allowing you to enjoy one-button flight anytime and anywhere. Perfect for beginners!"],
-product_num_offers:1,
-product_minimum_offer_price:"$15.97",
-is_best_seller:false,
-is_amazon_choice:false,
-is_prime:false,
-climate_pledge_friendly:false,
-sales_volume:"10K+ bought in past month",
-delivery:"FREE delivery Tue, Nov 4 on $35 of items shipped by AmazonOr fastest delivery Tomorrow, Oct 31",
-has_variations:true,
-product_badge:"Limited time deal"
-},{
+
 asin:"B0BZWRSRWV",
 product_title:"Ring Battery Doorbell | Home or business security with Head-to-Toe Video, Live View with Two-Way Talk, and Motion Detection &amp; Alerts (newest model), Satin Nickel Recycled Content Certification for Electrical and Electronic Equipment",
 product_price:"$49.99",

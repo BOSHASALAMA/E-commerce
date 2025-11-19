@@ -2,8 +2,8 @@
 import { Button } from '@/components/ui/button';
 import { AllProducts } from '@/types';
 import Image from 'next/image';
-import { useEffect, useState } from "react";
-import { Product} from '@/utils';
+import { useEffect, useState, useMemo, memo } from "react";
+import { Product, clothescategory, shoesCategory} from '@/utils';
 import { useRouter } from 'next/navigation';
 import { ShoppingCart, Heart } from 'lucide-react';
 import { useCart } from '@/Context/context';
@@ -11,6 +11,7 @@ import { topTrending } from '@/utils/filters';
 import Link from 'next/link';
 import { useRef } from 'react'
 import {motion} from 'framer-motion'
+import { toast } from 'sonner';
 
 const ProductSkeleton = () => (
   <div className="rounded-lg overflow-hidden shadow-lg bg-white">
@@ -25,16 +26,17 @@ const ProductSkeleton = () => (
   </div>
 );
 
-const Products = () => {
+const Products = memo(() => {
   const [products, setProducts] = useState <AllProducts[]> ([]);
   const router =useRouter()
   const [isLoading, setIsLoading] = useState(true);
   const [isLogin, setIsLogin] = useState<string | null>(null);
   const [isMobile, setIsMobile] = useState(false);
+  const [selectedSizes, setSelectedSizes] = useState<{ [key: string]: string }>({});
   const { handleWishlist, wishlist, handleCart, profile } = useCart();
   const scrollRef = useRef(null)
 
-     useEffect(()=>{
+useEffect(()=>{
 setProducts(Product)
 setIsLoading(false)
 if (typeof window !== 'undefined') {
@@ -46,15 +48,9 @@ if (typeof window !== 'undefined') {
 }
   },[])
 const checkLogged = (id:string)=>{
-  if(!isLogin){
-router.push('/signIn')
-  }else{
-router.push(`/productDetails/${id}`)
-  }
+  router.push(`/productDetails/${id}`)
 }
-const filteredProduct = products.filter((ele)=>{
-  return ele.product_original_price !== null
-})
+const filteredProduct = useMemo(() => products.filter((ele) => ele.product_original_price !== null), [products])
   return (
     <div className=" mx-auto px-7 py-8 bg-slate-50 dark:bg-gray-900 transition-colors duration-300">
       <div className="text-center py-12 px-4">
@@ -77,10 +73,11 @@ const filteredProduct = products.filter((ele)=>{
         ) : (
           // Show actual products when loaded
           topTrending.map((product , i) => (
-     <motion.div 
+     <motion.div
       initial={{opacity:0,y:50}}
       whileInView={{opacity:1,y:0}}
       viewport={{ once: true }}
+      style={{ willChange: 'transform' }}
       key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
         
         <div className="w-full h-[300px] relative overflow-hidden">
@@ -88,8 +85,9 @@ const filteredProduct = products.filter((ele)=>{
             className="object-fill group-hover:scale-105 transition-transform duration-300"
             src={`${product?.product_photo}`}
             fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
             priority={i < 4}
+            quality={80}
             alt={(product.product_title)}
           />
           {/* Always visible on mobile, hover on desktop */}
@@ -108,11 +106,63 @@ const filteredProduct = products.filter((ele)=>{
                 variant="outline"
                 size="icon"
                 className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
-                onClick={() => handleCart(product.asin, profile, product)}
+                onClick={() => {
+                  const isClothesProduct = clothescategory.some(item => item.asin === product.asin);
+                  const isShoesProduct = shoesCategory.some(item => item.asin === product.asin);
+                  if ((isClothesProduct || isShoesProduct) && !selectedSizes[product.asin]) {
+                          toast.error('Please select a size from here or product details page before adding to cart.');
+                    return;
+                  }
+                  handleCart(product.asin, profile, product, selectedSizes[product.asin]);
+                }}
               >
                 <ShoppingCart className="h-4 w-4" />
               </Button>
             </div>
+            {/* Size selection buttons on hover */}
+            {clothescategory.some(item => item.asin === product.asin) && (
+              <div className="w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2">
+                <div className="flex flex-wrap gap-1 justify-center">
+                  {['M', 'L', 'XL', '2XL', '3XL'].map((size) => (
+                    <button
+                      key={size}
+                        className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                        selectedSizes[product.asin] === size  ? 'bg-primary text-primary-foreground border-primary'
+                        : 'bg-background text-foreground border-border hover:bg-accent'
+                      }`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedSizes(prev => ({ ...prev, [product.asin]: size }));
+                      }}
+                    >
+                      {size}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+            {/* Size selection slider for shoes */}
+            {shoesCategory.some(item => item.asin === product.asin) && (
+              <div className={`w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 hidden md:flex flex-col items-center gap-2 ${isMobile ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
+                <div className="relative w-[90%] max-w-xs">
+                  <input
+                    type="range"
+                    min="36"
+                    max="45"
+                    value={selectedSizes[product.asin] || '36'}
+                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
+                    className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                  />
+                  <div className="flex justify-between text-xs text-gray-300 mt-1">
+                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-white' : ''}>
+                        {size}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
             {/* Bottom center button */}
             <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
               <Button onClick={()=>checkLogged(product.asin)}>
@@ -132,7 +182,7 @@ const filteredProduct = products.filter((ele)=>{
               Price: {product.product_price}
             </p>
           </div>
-      
+
         </div>
     </motion.div>
         )))}
@@ -164,6 +214,7 @@ const filteredProduct = products.filter((ele)=>{
         initial={{opacity:0,y:50}}
         whileInView={{opacity:1,y:0}}
         viewport={{ once: true }}
+        style={{ willChange: 'transform' }}
      key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
         
         <div className="w-full h-[300px] relative overflow-hidden">
@@ -171,8 +222,9 @@ const filteredProduct = products.filter((ele)=>{
             className="object-fill group-hover:scale-105 transition-transform duration-300"
             src={`${product?.product_photo}`}
             fill
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
             priority={i < 4}
+            quality={80}
             alt={(product.product_title)}
           />
           {/* Always visible on mobile, hover on desktop */}
@@ -191,11 +243,63 @@ const filteredProduct = products.filter((ele)=>{
                 variant="outline"
                 size="icon"
                 className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
-                onClick={() => handleCart(product.asin, profile, product)}
+                onClick={() => {
+                  const isClothesProduct = clothescategory.some(item => item.asin === product.asin);
+                  const isShoesProduct = shoesCategory.some(item => item.asin === product.asin);
+                  if ((isClothesProduct || isShoesProduct) && !selectedSizes[product.asin]) {
+                    toast.error('Please select a size before adding to cart.');
+                    return;
+                  }
+                  handleCart(product.asin, profile, product, selectedSizes[product.asin]);
+                }}
               >
                 <ShoppingCart className="h-4 w-4" />
               </Button>
             </div>
+            {/* Size selection buttons on hover */}
+            {clothescategory.some(item => item.asin === product.asin) && (
+              <div className="w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2">
+                <div className="flex flex-wrap gap-1 justify-center">
+                  {['M', 'L', 'XL', '2XL', '3XL'].map((size) => (
+                    <button
+                      key={size}
+                      className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                        selectedSizes[product.asin] === size  ? 'bg-primary text-primary-foreground border-primary'
+                        : 'bg-background text-foreground border-border hover:bg-accent'
+                      }`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedSizes(prev => ({ ...prev, [product.asin]: size }));
+                      }}
+                    >
+                      {size}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+            {/* Size selection slider for shoes */}
+            {shoesCategory.some(item => item.asin === product.asin) && (
+              <div className={`w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 ${isMobile ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
+                <div className="relative w-[90%] max-w-xs">
+                  <input
+                    type="range"
+                    min="36"
+                    max="45"
+                    value={selectedSizes[product.asin] || '36'}
+                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
+                    className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                  />
+                  <div className="flex justify-between text-xs text-gray-300 mt-1">
+                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-black md:text-white' : ''}>
+                        {size}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
             {/* Bottom center button */}
             <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
               <Button
@@ -227,8 +331,6 @@ const filteredProduct = products.filter((ele)=>{
       )))}
         
       </div>
-        <div className="grid grid-cols-1 gap-6 ">
-        
         {isLoading ? (
           // Show 8 skeleton loaders while loading
           [...Array(2)].map((_, index) => (
@@ -236,7 +338,7 @@ const filteredProduct = products.filter((ele)=>{
           ))
         ) : (
           <div ref={scrollRef} className='grid grid-cols-2 gap-5 mt-36 text-white'>
-<motion.div 
+<motion.div
   initial={{opacity:0,y:50}}
   whileInView={{opacity:1,y:0}}
   transition={{duration:.8}}
@@ -250,7 +352,7 @@ const filteredProduct = products.filter((ele)=>{
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
 </motion.div>
-  <motion.div 
+  <motion.div
   initial={{opacity:0,y:50}}
   whileInView={{opacity:1,y:0}}
   transition={{duration:.8}}
@@ -264,11 +366,10 @@ const filteredProduct = products.filter((ele)=>{
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
 </motion.div>
-     </div>   
+          </div>
         )}
-      </div>
     </div>
   )
-}
+});
 
 export default Products

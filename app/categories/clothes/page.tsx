@@ -1,13 +1,14 @@
 'use client'
 import { Button } from '@/components/ui/button';
 import { AllProducts  } from '@/types';
-import { clothescategory } from '@/utils';
+import { clothescategory } from '@/utils/clothes';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from "react";
 import { ShoppingCart, Heart } from 'lucide-react';
 import { useCart } from '@/Context/context';
 import Footer from '@/_components/Footer';
+import { toast } from 'sonner';
 const ProductSkeleton = () => (
   <div className="rounded-lg overflow-hidden shadow-lg bg-card">
     <div className="w-full h-64 bg-muted animate-pulse" />
@@ -26,16 +27,14 @@ const page = () => {
     const [isLoading, setIsLoading] = useState(true);
     const [isLogin, setIsLogin] = useState<string | null>(null);
     const [isMobile, setIsMobile] = useState(false);
+    const [selectedSizes, setSelectedSizes] = useState<{[key: string]: string}>({});
     const router =useRouter()
     const { handleWishlist, wishlist, handleCart, profile } = useCart();
+    const isClothesProduct = true; // Since this is the clothes category page
     
 
 const checkLogged = (id:string)=>{
-  if(!isLogin){
-router.push('/signIn')
-  }else{
-router.push(`/productDetails/${id}`)
-  }
+  router.push(`/productDetails/${id}`)
 }
   useEffect(()=>{
         setProducts(clothescategory)
@@ -58,10 +57,9 @@ router.push(`/productDetails/${id}`)
                           <div className='w-[300px] h-[200px] pt-32 relative'>      
            <Image src="https://kitpapa.net/glamz/wp-content/uploads/2025/09/image-119.webp" width={300} height={200} alt='' className="absolute left-0 bottom-0"/>
        </div>
-             <div className='pt-8 flex flex-col w-[75%] md:w-[50%]'>
+             <div className='flex flex-col justify-center w-[75%] md:w-[50%]'>
                   <h3 className="text-2xl md:text-4xl font-bold">Free-Spirited Fashion</h3>
                  <p className='py-3'>Get Street Style Savvy with our edgy and trendy clothing.</p>
-                   <Button variant="destructive" className='relative z-2 md:w-[40%] w-[70%] bg-green-50 text-cyan-600 dark:text-cyan-600'> EXPLORE NOW</Button>
              </div>
        
                </div>
@@ -102,11 +100,41 @@ router.push(`/productDetails/${id}`)
                  variant="outline"
                  size="icon"
                  className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
-                 onClick={() => handleCart(product.asin, profile, product)}
+                 onClick={() => {
+                   const selectedSize = selectedSizes[product.asin];
+                   if (!selectedSize) {
+                     toast.error('Please select a size from here or product details page before adding to cart.');
+                     return;
+                   }
+                   handleCart(product.asin, profile, product, selectedSize);
+                 }}
                >
                  <ShoppingCart className="h-4 w-4" />
                </Button>
              </div>
+
+             {/* Size selection buttons on hover */}
+             <div className="w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2  flex flex-col items-center gap-2">
+               <div className="flex flex-wrap gap-2 justify-center items-end">
+                 {['M', 'L', 'XL', '2XL', '3XL'].map((size) => (
+                   <button
+                     key={size}
+                     className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                       selectedSizes[product.asin] === size
+                          ? 'bg-primary text-primary-foreground border-primary'
+                         : 'bg-background text-foreground border-border hover:bg-accent'
+                     }`}
+                     onClick={(e) => {
+                       e.stopPropagation();
+                       setSelectedSizes(prev => ({ ...prev, [product.asin]: size }));
+                     }}
+                   >
+                     {size}
+                   </button>
+                 ))}
+               </div>
+             </div>
+
              {/* Bottom center button */}
              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
                <Button

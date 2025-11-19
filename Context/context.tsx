@@ -8,6 +8,7 @@ export interface CartItem {
   product: AllProducts;
   quantity?: number;
   userId: number;
+  size?: string;
 }
 
 export interface WishlistItem {
@@ -19,7 +20,7 @@ type CartContextType = {
   cart: CartItem[];
   setCart: React.Dispatch<React.SetStateAction<CartItem[]>>;
   cartCount: number;
-  handleCart: (itemId: string, profile: Profile | null, product: AllProducts) => Promise<void>;
+  handleCart: (itemId: string, profile: Profile | null, product: AllProducts, size?: string) => Promise<void>;
   clearCart: () => void;
   resetCartCount: () => void;
   wishlist: WishlistItem[];
@@ -84,7 +85,7 @@ export function CartProvider({
       if (userEmail) {
         setCurrentUserEmail(userEmail);
       } else {
-        setCurrentUserEmail(null);
+        setCurrentUserEmail('guest'); // Use 'guest' for non-logged in users
       }
     };
 
@@ -105,32 +106,34 @@ export function CartProvider({
       setCart(savedCart);
       const savedWishlist = loadWishlistFromLocalStorage(currentUserEmail);
       setWishlist(savedWishlist);
-      // Fetch profile if not set
-      if (!profile) {
-        const fetchProfile = async () => {
-          const user = localStorage.getItem('user');
-          if (user) {
-            try {
-              const res = await fetch(`https://api.escuelajs.co/api/v1/auth/profile`, {
-                headers: {
-                  "Authorization": `Bearer ${JSON.parse(user)}`
-                }
-              });
-              if (res.ok) {
-                const result = await res.json();
-                setProfile(result);
-              }
-            } catch (error) {
-              console.error('Error fetching profile:', error);
-            }
-          }
-        };
-        fetchProfile();
-      }
     } else {
       setCart([]);
       setWishlist([]);
       setProfile(null);
+    }
+  }, [currentUserEmail]);
+
+  useEffect(() => {
+    if (currentUserEmail && currentUserEmail !== 'guest' && !profile) {
+      const fetchProfile = async () => {
+        const user = localStorage.getItem('user');
+        if (user) {
+          try {
+            const res = await fetch(`https://api.escuelajs.co/api/v1/auth/profile`, {
+              headers: {
+                "Authorization": `Bearer ${JSON.parse(user)}`
+              }
+            });
+            if (res.ok) {
+              const result = await res.json();
+              setProfile(result);
+            }
+          } catch (error) {
+            console.error('Error fetching profile:', error);
+          }
+        }
+      };
+      fetchProfile();
     }
   }, [currentUserEmail, profile]);
 
@@ -146,44 +149,43 @@ export function CartProvider({
     }
   }, [wishlist, currentUserEmail]);
 
-  const handleCart = async (itemId: string, profile: Profile | null, product: AllProducts) => {
-    if (!profile) {
-      console.log('Profile not loaded yet');
-      return;
-    }
-    const newCart = {
-      userId: profile.id,
-      products: [{ id: itemId }]
-    };
+  const handleCart = async (itemId: string, profile: Profile | null, product: AllProducts, size?: string) => {
+    const userId = profile?.id ?? 0; // Use 0 for guest users
+
+    // Update local cart immediately
+    setCart((prev) => {
+      const existingItemIndex = prev.findIndex(item => item.product.asin === product.asin && item.userId === userId && item.size === size);
+      if (existingItemIndex !== -1) {
+        // Increment quantity
+        const updatedCart = [...prev];
+        updatedCart[existingItemIndex] = {
+          ...updatedCart[existingItemIndex],
+          quantity: (updatedCart[existingItemIndex].quantity || 1) + 1
+        };
+        return updatedCart;
+      } else {
+        // Add new item
+        return [...prev, { product, userId, quantity: 1, size }];
+      }
+    });
+
+    toast.success('Added to cart successfully!');
+
+    // Try to sync with API (optional)
     try {
+      const newCart = {
+        userId,
+        products: [{ id: itemId }]
+      };
       const res = await fetch('https://fakestoreapi.com/carts', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(newCart)
-      })
-      const data = await res.json()
-      console.log(data)
-      setCart((prev) => {
-        const existingItemIndex = prev.findIndex(item => item.product.asin === product.asin && item.userId === profile.id);
-        if (existingItemIndex !== -1) {
-          // Increment quantity
-          const updatedCart = [...prev];
-          updatedCart[existingItemIndex] = {
-            ...updatedCart[existingItemIndex],
-            quantity: (updatedCart[existingItemIndex].quantity || 1) + 1
-          };
-          return updatedCart;
-        } else {
-          // Add new item
-          return [...prev, { product, userId: profile.id as number, quantity: 1 }];
-        }
-      })
-      console.log(cart)
-      toast.success('added successfully')
+      });
+      const data = await res.json();
+      console.log('API response:', data);
     } catch (err) {
-      console.log('Error adding to cart:', err)
-    }finally{
-      
+      console.log('API sync failed, but local cart updated:', err);
     }
   }
 
@@ -196,12 +198,7 @@ export function CartProvider({
   }, []);
 
   const handleWishlist = (product: AllProducts) => {
-    const userEmail = localStorage.getItem('userEmail');
-    if (!userEmail) {
-      toast.error('Please sign in to add to wishlist');
-      return;
-    }
-    const userId = parseInt(localStorage.getItem('userId') || '0');
+    const userId = profile?.id ?? 0; // Use 0 for guest users
     setWishlist((prev) => {
       const existingItemIndex = prev.findIndex(item => item.product && item.product.asin === product.asin && item.userId === userId);
       if (existingItemIndex !== -1) {

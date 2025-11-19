@@ -15,26 +15,23 @@ interface Order {
 
 const Orders = () => {
   const [orders, setOrders] = useState<Order[]>([]);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   useEffect(() => {
-    const userId = localStorage.getItem('userId');
-    if (userId) {
-      const storedOrders = JSON.parse(localStorage.getItem(`orders_${userId}`) || '[]');
-      setOrders(storedOrders);
-    } else {
-      toast.error('User not logged in');
-    }
+    const user = localStorage.getItem('user');
+    const userId = localStorage.getItem('userId') || 'guest';
+    setIsLoggedIn(!!user);
+    const storedOrders = JSON.parse(localStorage.getItem(`orders_${userId}`) || '[]');
+    setOrders(storedOrders);
   }, []);
 
   const handleRemoveOrder = (orderId: string) => {
-    const userId = localStorage.getItem('userId');
-    if (userId) {
-      const updatedOrders = orders.filter(order => order.id !== orderId);
-      localStorage.setItem(`orders_${userId}`, JSON.stringify(updatedOrders));
-      setOrders(updatedOrders);
-      toast.success('Order removed successfully');
-      window.dispatchEvent(new Event('ordersUpdated'));
-    }
+    const userId = localStorage.getItem('userId') || 'guest';
+    const updatedOrders = orders.filter(order => order.id !== orderId);
+    localStorage.setItem(`orders_${userId}`, JSON.stringify(updatedOrders));
+    setOrders(updatedOrders);
+    toast.success('Order removed successfully');
+    window.dispatchEvent(new Event('ordersUpdated'));
   };
 
   return (
@@ -65,6 +62,9 @@ const Orders = () => {
                       <div className='flex-1'>
                         <p className='font-medium dark:text-white'>{item.product.product_title.slice(0, 50)}...</p>
                         <p className='text-sm text-gray-500 dark:text-gray-400'>Quantity: {item.quantity}</p>
+                        {item.size && (
+                          <p className='text-sm text-gray-500 dark:text-gray-400'>Size: {item.size}</p>
+                        )}
                         <p className='text-sm text-gray-500 dark:text-gray-400'>Total Price: ${parseFloat(item.product.product_price.replace(/[^0-9.-]+/g, '') || '0').toFixed(2)}</p>
                       </div>
                     </div>

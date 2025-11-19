@@ -8,16 +8,21 @@ const Hero = () => {
       title: "Look Fashion",
       button: "Explore Component",
       src: "/hero1.jpg",
+      href:"/categories/clothes"
     },
     {
       title: "Modern Items",
       button: "Explore Component",
       src: "/hero5.jpg",
+      href:"/categories/electronics"
+
     },
     {
       title: "Elite Collection",
       button: "Explore Component",
       src: "/hero6.jpg",
+      href:"/categories/furniture"
+
     },
    
   ];

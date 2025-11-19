@@ -1,12 +1,13 @@
 'use client'
 import { Button } from '@/components/ui/button';
 import { AllProducts } from '@/types';
-import { shoesCategory } from '@/utils';
+import { shoesCategory } from '@/utils/shoes';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from "react";
 import { ShoppingCart, Heart } from 'lucide-react';
 import { useCart } from '@/Context/context';
+import { toast } from 'sonner';
 import Footer from '@/_components/Footer';
 const ProductSkeleton = () => (
   <div className="rounded-lg overflow-hidden shadow-lg bg-card">
@@ -26,14 +27,11 @@ const page = () => {
     const [isLoading, setIsLoading] = useState(true);
     const [isLogin, setIsLogin] = useState<string | null>(null);
     const [isMobile, setIsMobile] = useState(false);
+    const [selectedSizes, setSelectedSizes] = useState<{ [key: string]: string }>({});
     const router =useRouter()
     const { handleWishlist, wishlist, handleCart, profile } = useCart();
     const checkLogged = (id:string)=>{
-      if(!isLogin){
-    router.push('/signIn')
-      }else{
-    router.push(`/productDetails/${id}`)
-      }
+      router.push(`/productDetails/${id}`)
     }
   useEffect(()=>{
         setProducts(shoesCategory)
@@ -56,11 +54,9 @@ const page = () => {
                                  <div className='w-[300px] h-[200px] pt-32 relative'>      
                   <Image src="https://kitpapa.net/footsy/wp-content/uploads/2024/09/pngwing.com-9-1-1.png" width={300} height={200} alt='' className="absolute left-0 bottom-0"/>
               </div>
-                    <div className='pt-8 flex flex-col w-[75%] md:w-[50%]'>
+                    <div className='flex flex-col justify-center w-[75%] md:w-[50%]'>
                          <h3 className="text-2xl md:text-4xl font-bold">Free-Spirited Fashion</h3>
-                        <p className='py-3'>Get Street Style Savvy with our edgy and trendy clothing.</p>
-                          <Button variant="destructive" className='relative z-2 md:w-[40%] w-[70%] bg-green-50 text-cyan-600 dark:text-cyan-600'> EXPLORE NOW</Button>
-       
+                        <p className='py-3'>Get Street Style Savvy with our edgy and trendy clothing.</p>       
                     </div>
               
                       </div>
@@ -101,11 +97,37 @@ const page = () => {
                  variant="outline"
                  size="icon"
                  className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
-                 onClick={() => handleCart(product.asin, profile, product)}
+                 onClick={() => {
+                   if (!selectedSizes[product.asin]) {
+                     toast.error('Please select a size from here or product details page before adding to cart.');
+                     return;
+                   }
+                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
+                 }}
                >
                  <ShoppingCart className="h-4 w-4" />
                </Button>
              </div>
+             {/* Size selection slider for shoes */}
+              <div className="w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 hidden md:flex flex-col items-center gap-2">
+                <div className="relative w-[90%] max-w-xs">
+                  <input
+                    type="range"
+                    min="36"
+                    max="45"
+                    value={selectedSizes[product.asin] || '36'}
+                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
+                    className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                  />
+                  <div className="flex justify-between text-xs text-gray-300 mt-1">
+                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-white' : ''}>
+                        {size}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
              {/* Bottom center button */}
              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
                <Button

@@ -22,14 +22,7 @@ const placeOrder = () => {
   const router = useRouter();
   const { cart, setCart } = useCart();
 
-  useEffect(() => {
-    const user = localStorage.getItem('user');
-    if (!user) {
-      toast.error('Please sign in to place an order');
-      router.push('/signIn');
-      return;
-    }
-  }, [router]);
+
 
   useEffect(() => {
     const storedPaymentMethod = localStorage.getItem('paymentMethod');
@@ -46,11 +39,7 @@ const placeOrder = () => {
     e.preventDefault();
     setLoading(true);
     try {
-      const userId = localStorage.getItem('userId');
-      if (!userId) {
-        toast.error('User not logged in');
-        return;
-      }
+      const userId = localStorage.getItem('userId') || 'guest';
 
       const totalPrice = cart.reduce((total, item) => {
         const price = parseFloat(item.product.product_price.replace(/[^0-9.-]+/g, '') || '0');
@@ -223,6 +212,9 @@ const placeOrder = () => {
                 <div className='flex-1'>
                   <p className='font-medium dark:text-white'>{item.product.product_title.slice(0, 30)}...</p>
                   <p className='text-sm text-gray-500 dark:text-gray-400'>Qty: {item.quantity || 1}</p>
+                  {item.size && (
+                    <p className='text-sm text-gray-500 dark:text-gray-400'>Size: {item.size}</p>
+                  )}
                 </div>
                 <p className='font-semibold dark:text-white'>${(parseFloat(item.product.product_price.replace(/[^0-9.-]+/g, '') || '0') * (item.quantity || 1)).toFixed(2)}</p>
               </div>

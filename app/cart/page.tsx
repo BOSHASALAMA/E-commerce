@@ -94,6 +94,11 @@ const Cart = () => {
                               {ele?.product?.product_star_rating || "N/A"}
                             </span>
                           </div>
+                          {ele.size && (
+                            <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
+                              Size: {ele.size}
+                            </p>
+                          )}
                           {/* Quantity Controls - Mobile */}
                           <div className="md:hidden flex items-center gap-3 mt-3">
                             <div className="flex items-center border border-gray-300 dark:border-gray-600 rounded-lg">

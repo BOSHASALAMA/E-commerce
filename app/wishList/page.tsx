@@ -3,9 +3,13 @@ import { Button } from '@/components/ui/button';
 import { useCart } from '@/Context/context';
 import { CircleX, Heart, ShoppingCart, Plus } from 'lucide-react';
 import Link from 'next/link';
+import { clothescategory, shoesCategory } from '@/utils';
+import { useState } from 'react';
+import { toast } from 'sonner';
 
 const WishlistPage = () => {
     const {wishlist , setWishlist, handleCart}=useCart()
+    const [selectedSizes, setSelectedSizes] = useState<{ [key: string]: string }>({});
 
     const handleRemoveFromWishlist = (asin: string) => {
       setWishlist(prev => prev.filter(item => item.product && item.product.asin !== asin));
@@ -52,11 +56,55 @@ const WishlistPage = () => {
                       <h3 className="font-semibold text-gray-900 dark:text-white text-sm md:text-base truncate">
                         {(ele?.product?.product_title).slice(0,35)}...
                       </h3>
-                      <div className="flex items-center gap-2 mt-1">
-                        <span className="text-yellow-500">★</span>
-                        <span className="text-sm text-gray-600 dark:text-gray-400">
-                          {ele?.product?.product_star_rating || "N/A"}
-                        </span>
+                      <div className="flex flex-col gap-2 mt-1">
+                        <div className="flex items-center gap-2">
+                          <span className="text-yellow-500">★</span>
+                          <span className="text-sm text-gray-600 dark:text-gray-400">
+                            {ele?.product?.product_star_rating || "N/A"}
+                          </span>
+                        </div>
+                        {/* Size selection for clothes */}
+                        {clothescategory.some(item => item.asin === ele.product.asin) && (
+                          <div className="flex flex-wrap gap-1">
+                            {['M', 'L', 'XL', '2XL', '3XL'].map((size) => (
+                              <button
+                                key={size}
+                                className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                                  selectedSizes[ele.product.asin] === size  ? 'bg-primary text-primary-foreground border-primary'
+                                  : 'bg-background text-foreground border-border hover:bg-accent'
+                                }`}
+                                onClick={() => {
+                                  setSelectedSizes(prev => ({ ...prev, [ele.product.asin]: size }));
+                                }}
+                              >
+                                {size}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                        {/* Size selection for shoes */}
+                        {shoesCategory.some(item => item.asin === ele.product.asin) && (
+                          <div className="relative w-full max-w-xs">
+                            <input
+                              type="range"
+                              min="36"
+                              max="45"
+                              value={selectedSizes[ele.product.asin] || '36'}
+                              onChange={(e) => setSelectedSizes(prev => ({ ...prev, [ele.product.asin]: e.target.value }))}
+                              className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                            />
+                            <div className="flex justify-between text-xs text-gray-500 mt-1">
+                              {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                                <span key={size} className={selectedSizes[ele.product.asin] === size ? 'font-bold text-primary' : ''}>
+                                  {size}
+                                </span>
+                              ))}
+                            </div>
+                            <div className="text-center mt-1">
+                              <span className="text-xs font-medium">Size: {selectedSizes[ele.product.asin] || '36'}</span>
+                            </div>
+                          </div>
+                        )}
                       </div>
                     </div>
                   </div>
@@ -69,9 +117,17 @@ const WishlistPage = () => {
                   </div>
 
                   {/* Actions */}
-                  <div className="flex justify-center items-center gap-3">
+                  <div className="flex flex-col items-center gap-3">
                     <Button
-                      onClick={() => handleCart(ele.product.asin, { id: parseInt(localStorage.getItem('userId') || '0') } as any, ele.product)}
+                      onClick={() => {
+                        const isClothesProduct = clothescategory.some(item => item.asin === ele.product.asin);
+                        const isShoesProduct = shoesCategory.some(item => item.asin === ele.product.asin);
+                        if ((isClothesProduct || isShoesProduct) && !selectedSizes[ele.product.asin]) {
+                          toast.error('Please select a size before adding to cart.');
+                          return;
+                        }
+                        handleCart(ele.product.asin, null, ele.product, selectedSizes[ele.product.asin]);
+                      }}
                       className="bg-linear-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
                     >
                       <ShoppingCart className="w-4 h-4" />

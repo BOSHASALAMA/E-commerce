@@ -1,9 +1,10 @@
 'use client'
 import { useParams } from 'next/navigation';
 import {useState,useEffect} from 'react'
-import { AllProducts , Profile} from '../../../types';
+import { AllProducts } from '../../../types';
 import { clothescategory , electronicsCategory, shoesCategory ,furnitureCategory} from '@/utils';
 import { useCart } from '@/Context/context';
+import { toast } from 'sonner';
 
 
 
@@ -27,12 +28,17 @@ const ProductDetailsPage = () => {
     const [isLoading, setIsLoading] = useState(true);
     const [product, setProduct] = useState(null as AllProducts | null);
     const [thumbnail, setThumbnail] = useState(null as string | null);
+    const [selectedSize, setSelectedSize] = useState<string>('');
     const {itemId} = useParams();
-    const [profile, setProfile] = useState<Profile | null>(null)
-    const { handleCart, handleWishlist } = useCart();
-    
+    const { handleCart, handleWishlist, profile } = useCart();
+
+    const isClothesProduct = product && clothescategory.some(item => item.asin === product.asin);
+    const isShoesProduct = product && shoesCategory.some(item => item.asin === product.asin);
+    const sizes = ['M', 'L', 'XL', '2X', '3X'];
+    const shoeSizes = Array.from({ length: 10 }, (_, i) => (36 + i).toString()); // 36 to 45
+
 const handleItem = ()=>{
-const concatArray = clothescategory.concat(shoesCategory).concat(electronicsCategory).concat(furnitureCategory)    
+const concatArray = clothescategory.concat(shoesCategory).concat(electronicsCategory).concat(furnitureCategory)
 const filtered: any = concatArray.filter((ele)=>{
             return ele.asin == itemId
         })
@@ -44,24 +50,10 @@ const filtered: any = concatArray.filter((ele)=>{
 
         setIsLoading(false)
 }
-  const profileDetails = async ()=>{
-            const user = localStorage.getItem('user');
-            if (user) {
-                const res = await fetch(`https://api.escuelajs.co/api/v1/auth/profile`, {
-                    headers: {
-                        "Authorization": `Bearer ${JSON.parse(user)}`
-                    }
-                });
-                let result = await res.json();
-                setProfile(result)
-                
-            }
-        }
 
          useEffect(()=>{
         handleItem()
-        profileDetails()
-        
+
       },[])
   return (
     <div className='py-28'>
@@ -112,8 +104,67 @@ const filtered: any = concatArray.filter((ele)=>{
                         ))}
                     </ul>
 
+                    {isClothesProduct && (
+                        <div className="mt-6">
+                            <p className="text-lg font-medium text-foreground mb-3">Select Size</p>
+                            <div className="flex flex-wrap gap-2">
+                                {sizes.map((size) => (
+                                    <button
+                                        key={size}
+                                        onClick={() => setSelectedSize(size)}
+                                        className={`px-4 py-2 border rounded-lg transition-colors ${
+                                            selectedSize === size
+                                                ? 'bg-primary text-primary-foreground border-primary'
+                                                : 'bg-background text-foreground border-border hover:bg-accent'
+                                        }`}
+                                    >
+                                        {size}
+                                    </button>
+                                ))}
+                            </div>
+                        </div>
+                    )}
+
+                    {isShoesProduct && (
+                        <div className="mt-6">
+                            <p className="text-lg font-medium text-foreground mb-3">Select Shoe Size</p>
+                            <div className="relative">
+                                <input
+                                    type="range"
+                                    min="36"
+                                    max="45"
+                                    value={selectedSize || '36'}
+                                    onChange={(e) => setSelectedSize(e.target.value)}
+                                    className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                                />
+                                <div className="flex justify-between text-xs text-gray-500 mt-1">
+                                    {shoeSizes.map((size) => (
+                                        <span key={size} className={selectedSize === size ? 'font-bold text-primary' : ''}>
+                                            {size}
+                                        </span>
+                                    ))}
+                                </div>
+                                <div className="text-center mt-2">
+                                    <span className="text-sm font-medium">Selected Size: {selectedSize || '36'}</span>
+                                </div>
+                            </div>
+                        </div>
+                    )}
+
                     <div className="flex items-center mt-10 gap-4 text-base">
-                        <button className="w-full py-4 cursor-pointer font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition rounded-lg shadow-sm" onClick={() => product && handleCart(itemId as string, profile, product)} >
+                        <button
+                            className="w-full py-4 cursor-pointer font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition rounded-lg shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                            onClick={() => {
+                                if (product) {
+                                    if ((isClothesProduct || isShoesProduct) && !selectedSize) {
+                                        toast.error('Please select a size before adding to cart.');
+                                        return;
+                                    }
+                                    handleCart(itemId as string, profile, product, selectedSize || undefined);
+                                }
+                            }}
+                            disabled={!product}
+                        >
                             Add to Cart
                         </button>
                         <button className="w-full py-4 cursor-pointer font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition rounded-lg shadow-sm" onClick={() => product && handleWishlist(product)}>

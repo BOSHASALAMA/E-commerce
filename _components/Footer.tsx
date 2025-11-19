@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
           {/* Company Info */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold text-orange-500 dark:text-cyan-600">ShopHub</h3>
@@ -26,8 +26,8 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold">Quick Links</h4>
+          <div className="space-y-4 flex flex-col items-start md:items-center">
+            <h4 className="text-lg ml-0 md:ml-4 font-semibold">Quick Links</h4>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
@@ -52,38 +52,6 @@ const Footer = () => {
               <li>
                 <Link href="/categories/shoes" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
                   Shoes
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Customer Service */}
-          <div className="space-y-4">
-            <h4 className="text-lg font-semibold">Customer Service</h4>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link href="#" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
-                  Contact Us
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
-                  Shipping Info
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
-                  Returns & Exchanges
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
-                  Size Guide
-                </Link>
-              </li>
-              <li>
-                <Link href="#" className="text-gray-300 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
-                  FAQ
                 </Link>
               </li>
             </ul>

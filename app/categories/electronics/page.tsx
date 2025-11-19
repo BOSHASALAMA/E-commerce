@@ -1,7 +1,7 @@
 'use client'
 import { Button } from '@/components/ui/button';
 import { AllProducts  } from '@/types';
-import { electronicsCategory } from '@/utils';
+import { electronicsCategory } from '@/utils/electronics';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from "react";
@@ -30,11 +30,7 @@ const page = () => {
     const { handleWishlist, wishlist, handleCart, profile } = useCart();
     
     const checkLogged = (id:string)=>{
-  if(!isLogin){
-router.push('/signIn')
-  }else{
-router.push(`/productDetails/${id}`)
-  }
+  router.push(`/productDetails/${id}`)
 }
   useEffect(()=>{
         setProducts(electronicsCategory)
@@ -57,10 +53,9 @@ router.push(`/productDetails/${id}`)
                                  <div className='w-[300px] h-[200px] pt-32 relative'>      
                   <Image src="https://kitpapa.net/audibee/wp-content/uploads/2024/10/Hero-Main-Image.png" width={400} height={300} alt='' className="absolute left-0 bottom-0"/>
               </div>
-                    <div className='pt-8 flex flex-col w-[75%] md:w-[50%]'>
+                    <div className='flex flex-col justify-center w-[75%] md:w-[50%]'>
                          <h3 className="text-2xl md:text-4xl font-bold">Unleash the Power of Sound</h3>
                         <p className='py-3'>Shop premium gadgets and smartphones at Telemobile Electronics. Find the newest models.</p>
-                          <Button variant="destructive" className='relative z-2 md:w-[40%] w-[70%] bg-green-50 text-cyan-600 dark:text-cyan-600'> EXPLORE NOW</Button>
        
                     </div>
               
