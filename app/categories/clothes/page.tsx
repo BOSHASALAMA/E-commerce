@@ -103,7 +103,7 @@ const checkLogged = (id:string)=>{
                  onClick={() => {
                    const selectedSize = selectedSizes[product.asin];
                    if (!selectedSize) {
-                     toast.error('Please select a size from here or product details page before adding to cart.');
+                     toast.error('Please select a size before adding to cart.');
                      return;
                    }
                    handleCart(product.asin, profile, product, selectedSize);
@@ -120,9 +120,8 @@ const checkLogged = (id:string)=>{
                    <button
                      key={size}
                      className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
-                       selectedSizes[product.asin] === size
-                          ? 'bg-primary text-primary-foreground border-primary'
-                         : 'bg-background text-foreground border-border hover:bg-accent'
+                       selectedSizes[product.asin] === size  ? 'bg-primary text-primary-foreground border-primary'
+                       : 'bg-background text-foreground border-border hover:bg-accent'
                      }`}
                      onClick={(e) => {
                        e.stopPropagation();

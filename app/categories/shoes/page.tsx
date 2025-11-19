@@ -27,6 +27,7 @@ const page = () => {
     const [isLoading, setIsLoading] = useState(true);
     const [isLogin, setIsLogin] = useState<string | null>(null);
     const [isMobile, setIsMobile] = useState(false);
+    const [isMedium, setIsMedium] = useState(false);
     const [selectedSizes, setSelectedSizes] = useState<{ [key: string]: string }>({});
     const router =useRouter()
     const { handleWishlist, wishlist, handleCart, profile } = useCart();
@@ -99,7 +100,7 @@ const page = () => {
                  className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
                  onClick={() => {
                    if (!selectedSizes[product.asin]) {
-                     toast.error('Please select a size from here or product details page before adding to cart.');
+                     toast.error('Please select a size before adding to cart.');
                      return;
                    }
                    handleCart(product.asin, profile, product, selectedSizes[product.asin]);
@@ -108,26 +109,7 @@ const page = () => {
                  <ShoppingCart className="h-4 w-4" />
                </Button>
              </div>
-             {/* Size selection slider for shoes */}
-              <div className="w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 hidden md:flex flex-col items-center gap-2">
-                <div className="relative w-[90%] max-w-xs">
-                  <input
-                    type="range"
-                    min="36"
-                    max="45"
-                    value={selectedSizes[product.asin] || '36'}
-                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
-                    className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
-                  />
-                  <div className="flex justify-between text-xs text-gray-300 mt-1">
-                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
-                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-white' : ''}>
-                        {size}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
+      
              {/* Bottom center button */}
              <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
                <Button
@@ -148,6 +130,26 @@ const page = () => {
              <p className="text-muted-foreground text-[12px] font-light">
                Price:{product.product_price}
              </p>
+           </div>
+           {/* Size selection slider for shoes */}
+           <div className={`w-full flex flex-col items-center gap-2 ${(isMobile || isMedium) ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
+             <div className="relative w-[90%] max-w-xs">
+               <input
+                 type="range"
+                 min="36"
+                 max="45"
+                 value={selectedSizes[product.asin] || '36'}
+                 onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
+                 className="w-full h-2 bg-linear-to-r from-gray-200 to-gray-300 rounded-lg appearance-none cursor-pointer slider"
+               />
+               <div className="flex justify-between text-xs text-gray-500 mt-1">
+                 {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                   <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-gray-700' : ''}>
+                     {size}
+                   </span>
+                 ))}
+               </div>
+             </div>
            </div>
          </div>
      </div>

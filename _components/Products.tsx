@@ -110,7 +110,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                   const isClothesProduct = clothescategory.some(item => item.asin === product.asin);
                   const isShoesProduct = shoesCategory.some(item => item.asin === product.asin);
                   if ((isClothesProduct || isShoesProduct) && !selectedSizes[product.asin]) {
-                          toast.error('Please select a size from here or product details page before adding to cart.');
+                     toast.error('Please select a size before adding to cart.');
                     return;
                   }
                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
@@ -126,7 +126,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                   {['M', 'L', 'XL', '2XL', '3XL'].map((size) => (
                     <button
                       key={size}
-                        className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
+                      className={`px-3 py-1 rounded text-sm font-medium transition-colors ${
                         selectedSizes[product.asin] === size  ? 'bg-primary text-primary-foreground border-primary'
                         : 'bg-background text-foreground border-border hover:bg-accent'
                       }`}
@@ -153,13 +153,13 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                     onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
                     className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
                   />
-                  <div className="flex justify-between text-xs text-gray-300 mt-1">
-                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
-                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-white' : ''}>
-                        {size}
-                      </span>
-                    ))}
-                  </div>
+                  <div className="flex justify-between text-xs text-gray-500 mt-1">
+                          {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                            <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-gray-700' : ''}>
+                              {size}
+                            </span>
+                          ))}
+                        </div>
                 </div>
               </div>
             )}
@@ -247,7 +247,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                   const isClothesProduct = clothescategory.some(item => item.asin === product.asin);
                   const isShoesProduct = shoesCategory.some(item => item.asin === product.asin);
                   if ((isClothesProduct || isShoesProduct) && !selectedSizes[product.asin]) {
-                    toast.error('Please select a size before adding to cart.');
+                     toast.error('Please select a size before adding to cart.');
                     return;
                   }
                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
@@ -278,28 +278,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                 </div>
               </div>
             )}
-            {/* Size selection slider for shoes */}
-            {shoesCategory.some(item => item.asin === product.asin) && (
-              <div className={`w-full absolute bottom-[20%] left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 ${isMobile ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
-                <div className="relative w-[90%] max-w-xs">
-                  <input
-                    type="range"
-                    min="36"
-                    max="45"
-                    value={selectedSizes[product.asin] || '36'}
-                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
-                    className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
-                  />
-                  <div className="flex justify-between text-xs text-gray-300 mt-1">
-                    {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
-                      <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-black md:text-white' : ''}>
-                        {size}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            )}
+         
             {/* Bottom center button */}
             <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
               <Button
@@ -325,6 +304,28 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
               {product.product_original_price}
             </p>
           </div>
+             {/* Size selection slider for shoes */}
+            {shoesCategory.some(item => item.asin === product.asin) && (
+              <div className={`w-full flex flex-col items-center gap-2 ${isMobile ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
+                <div className="relative w-[90%] max-w-xs">
+                  <input
+                    type="range"
+                    min="36"
+                    max="45"
+                    value={selectedSizes[product.asin] || '36'}
+                    onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
+                    className="w-full h-2 bg-linear-to-r from-gray-200 to-gray-300 rounded-lg appearance-none cursor-pointer slider"
+                  />
+                 <div className="flex justify-between text-xs text-gray-500 mt-1">
+                          {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
+                            <span key={size} className={selectedSizes[product.asin] === size ? 'font-bold text-gray-700' : ''}>
+                              {size}
+                            </span>
+                          ))}
+                        </div>
+                </div>
+              </div>
+            )}
         </div>
     </motion.div>
 
