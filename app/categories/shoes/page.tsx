@@ -75,7 +75,7 @@ const page = () => {
       <div key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up" >
          <div className="w-full h-[300px] relative overflow-hidden">
            <Image
-             className={`object-fill ${!isMobile ? 'group-hover:scale-105' : ''} transition-transform duration-300`}
+             className={`object-cover ${!isMobile ? 'group-hover:scale-105' : ''} transition-transform duration-300`}
              src={`${product?.product_photo}`}
              fill
              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -94,21 +94,22 @@ const page = () => {
                >
                  <Heart className={`h-4 w-4 ${wishlist.some(item => item.product && item.product.asin === product.asin) ? 'fill-red-500 text-red-500' : ''}`} />
                </Button>
-               <Button
-                 variant="outline"
-                 size="icon"
-                 className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
-                 onClick={() => {
-                   if (!selectedSizes[product.asin]) {
+                    <Button
+                      variant="outline"
+                      size="icon"
+                      className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
+                      onClick={() => {
+                        if (!selectedSizes[product.asin]) {
                      toast.error('Please select a size before adding to cart.');
-                     return;
-                   }
-                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
-                 }}
-                 aria-label="Add to cart"
-               >
-                 <ShoppingCart className="h-4 w-4" />
-               </Button>
+                          return;
+                        }
+                        handleCart(product.asin, profile, product, selectedSizes[product.asin]);
+                      }}
+                      aria-label="Add to cart"
+                    >
+                      <ShoppingCart className="h-4 w-4" />
+                      <span className="sr-only">Add to cart</span>
+                    </Button>
              </div>
       
              {/* Bottom center button */}
@@ -135,13 +136,14 @@ const page = () => {
            {/* Size selection slider for shoes */}
            <div className={`w-full flex flex-col items-center gap-2 ${(isMobile || isMedium) ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
              <div className="relative w-[90%] max-w-xs">
-               <input
+                            <input
                  type="range"
                  min="36"
                  max="45"
                  value={selectedSizes[product.asin] || '36'}
                  onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
                  className="w-full h-2 bg-linear-to-r from-gray-200 to-gray-300 rounded-lg appearance-none cursor-pointer slider"
+                 aria-label="Select shoe size"
                />
                <div className="flex justify-between text-xs text-gray-500 mt-1">
                  {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (

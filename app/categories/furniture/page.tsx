@@ -100,6 +100,7 @@ const page = () => {
                  aria-label="Add to cart"
                >
                  <ShoppingCart className="h-4 w-4" />
+                 <span className="sr-only">Add to cart</span>
                </Button>
              </div>
              {/* Bottom center button */}

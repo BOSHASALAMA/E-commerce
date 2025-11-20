@@ -4,7 +4,7 @@ import "./globals.css";
 import Header from "../_components/Header";
 import { Toaster } from "sonner";
 import { CartProvider } from "@/Context/context";
-import { SpeedInsights } from "@vercel/speed-insights/next"
+import Head from "next/head";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -32,7 +32,6 @@ export default function RootLayout({
           <CartProvider>
             <Header/>
             {children}
-            <SpeedInsights />
             <Toaster/>
           </CartProvider>
       </body>

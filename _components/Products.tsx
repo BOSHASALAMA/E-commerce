@@ -86,7 +86,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         
         <div className="w-full h-[300px] relative overflow-hidden">
           <Image
-            className="object-fill group-hover:scale-105 transition-transform duration-300"
+            className="object-cover group-hover:scale-105 transition-transform duration-300"
             src={`${product?.product_photo}`}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
@@ -106,6 +106,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                 aria-label={wishlist.some(item => item.product && item.product.asin === product.asin) ? 'Remove from wishlist' : 'Add to wishlist'}
               >
                 <Heart className={`h-4 w-4 ${wishlist.some(item => item.product && item.product.asin === product.asin) ? 'fill-red-500 text-red-500' : ''}`} />
+                <span className="sr-only">{wishlist.some(item => item.product && item.product.asin === product.asin) ? 'Remove from wishlist' : 'Add to wishlist'}</span>
               </Button>
               <Button
                 variant="outline"
@@ -123,6 +124,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                 aria-label="Add to cart"
               >
                 <ShoppingCart className="h-4 w-4" />
+                <span className="sr-only">Add to cart</span>
               </Button>
             </div>
             {/* Size selection buttons on hover */}
@@ -158,6 +160,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                     value={selectedSizes[product.asin] || '36'}
                     onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
                     className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                    aria-label="Select shoe size"
                   />
                   <div className="flex justify-between text-xs text-gray-500 mt-1">
                           {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
@@ -179,12 +182,12 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         </div>
         <div className="p-5">
           <div className='h-15'>
-            <p className="text-gray-700 text-[15.4px] font-light">
+            <p className="text-muted-foreground text-[15.4px] font-light">
             {product.product_title.replaceAll('&#x27;s',"").slice(0,35).toUpperCase()}...
           </p>
           </div>
           <div className="mt-2 flex justify-between items-center">
-            <p className="text-gray-700 text-[12px] font-light">
+            <p className="text-muted-foreground text-[12px] font-light">
               Price: {product.product_price}
             </p>
           </div>
@@ -196,7 +199,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         <div className="text-center py-16 px-4 mt-32">
           <div className="animate-fade-in-up">
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
-              <span className="text-orange-500 dark:text-cyan-500">Hot Deals!</span>
+              <span className="text-orange-700 dark:text-cyan-500">Hot Deals!</span>
               <span className="block text-2xl md:text-4xl lg:text-5xl font-bold text-gray-700 dark:text-gray-200 mt-2">
                 Get our best prices
               </span>
@@ -224,8 +227,8 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
      key={i} className="bg-card relative shadow-lg overflow-hidden w-full max-w-sm hover:shadow-2xl transition-all duration-300 group  border border-border/50 hover:border-primary/20 hover:scale-105 transform-gpu animate-fade-in-up">
         
         <div className="w-full h-[300px] relative overflow-hidden">
-          <Image
-            className="object-fill group-hover:scale-105 transition-transform duration-300"
+                <Image
+            className="object-cover group-hover:scale-105 transition-transform duration-300"
             src={`${product?.product_photo}`}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
@@ -300,7 +303,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         </div>
         <div className="p-5">
           <div className='h-15'>
-            <p className="text-gray-700 text-[15.4px] font-light">
+            <p className="text-muted-foreground text-[15.4px] font-light">
             {product.product_title.replaceAll('&#x27;s',"").slice(0,35).toUpperCase()}...
           </p>
           </div>

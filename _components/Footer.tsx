@@ -8,18 +8,18 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-2xl font-bold text-orange-500 dark:text-cyan-600">ShopHub</h3>
+            <h3 className="text-2xl font-bold text-orange-700 dark:text-cyan-600">ShopHub</h3>
             <p className="text-gray-300 text-sm leading-relaxed">
               Your one-stop destination for quality products. Discover amazing deals on electronics, fashion, home goods, and more.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
+              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300" aria-label="Facebook">
                 <Facebook className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
+              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300" aria-label="Twitter">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300">
+              <a href="#" className="text-gray-400 hover:text-orange-500 dark:hover:text-cyan-600 transition-colors duration-300" aria-label="Instagram">
                 <Instagram className="h-5 w-5" />
               </a>
             </div>
@@ -88,7 +88,7 @@ const Footer = () => {
                 placeholder="Enter your email"
                 className="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg text-white placeholder-gray-400 focus:outline-none focus:border-orange-500"
               />
-              <button className="px-6 py-2 bg-orange-500 dark:bg-cyan-600 hover:bg-orange-600 dark:hover:bg-cyan-500  text-white rounded-r-lg transition-colors duration-300">
+              <button className="px-6 py-2 bg-orange-700 dark:bg-cyan-600 hover:bg-orange-600 dark:hover:bg-cyan-500  text-white rounded-r-lg transition-colors duration-300">
                 Subscribe
               </button>
             </div>

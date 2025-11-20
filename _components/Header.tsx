@@ -152,7 +152,7 @@ const Header = () => {
        <nav className="flex items-center justify-between gap-8 px-4 sm:px-6 md:px-16 lg:px-24 xl:px-28 py-3 sm:py-4 shadow-xl bg-background transition-colors duration-200 fixed z-50 w-full">
 
             <Link href="/" className="flex items-center shrink-0">
-                <span style={{fontFamily:'"Pacifico", cursive'}} className="text-orange-500 dark:text-cyan-500 text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">Orvex</span>
+                <span style={{fontFamily:'"Pacifico", cursive'}} className="text-orange-800 dark:text-cyan-500 text-2xl sm:text-3xl lg:text-4xl font-bold mb-2">Orvex</span>
             </Link>
 
             {/* Desktop Menu */}

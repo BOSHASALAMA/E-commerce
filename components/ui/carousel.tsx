@@ -2,6 +2,7 @@
 import Link from "next/link";
 import React from "react";
 import { useState, useRef, useId, useEffect } from "react";
+import Image from "next/image";
 
 interface SlideData {
   title: string;
@@ -47,12 +48,17 @@ const Slide = ({ slide, index, current, handleSlideClick }: SlideProps) => {
   }, []);
 
   const handleMouseMove = (event: React.MouseEvent) => {
-    const el = slideRef.current;
-    if (!el) return;
+    if (frameRef.current !== undefined) return; // Throttle updates
 
-    const r = el.getBoundingClientRect();
-    xRef.current = event.clientX - (r.left + Math.floor(r.width / 2));
-    yRef.current = event.clientY - (r.top + Math.floor(r.height / 2));
+    frameRef.current = requestAnimationFrame(() => {
+      const el = slideRef.current;
+      if (!el) return;
+
+      const r = el.getBoundingClientRect();
+      xRef.current = event.clientX - (r.left + Math.floor(r.width / 2));
+      yRef.current = event.clientY - (r.top + Math.floor(r.height / 2));
+      frameRef.current = undefined;
+    });
   };
 
   const handleMouseLeave = () => {
@@ -60,8 +66,8 @@ const Slide = ({ slide, index, current, handleSlideClick }: SlideProps) => {
     yRef.current = 0;
   };
 
-  const imageLoaded = (event: React.SyntheticEvent<HTMLImageElement>) => {
-    event.currentTarget.style.opacity = "1";
+  const imageLoaded = () => {
+    // Image loading handled by Next.js Image component
   };
 
   const { src, button, title ,href } = slide;

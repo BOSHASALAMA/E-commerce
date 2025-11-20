@@ -8,6 +8,7 @@ import { shoesCategory } from '@/utils/shoes'
 import { electronicsCategory } from '@/utils/electronics'
 import { useCart } from '@/Context/context';
 import { toast } from 'sonner';
+import Image from 'next/image';
 
 
 
@@ -72,7 +73,7 @@ const filtered: any = concatArray.filter((ele)=>{
                             product?.product_photos?.map((image, index) => (
                                 image ? (
                                 <div key={index} onClick={() => setThumbnail(image)} className=" rounded overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow" >
-                                    <img src={image} className='w-24 h-24 object-cover' alt={`Thumbnail ${index + 1}`} />
+                                    <Image src={image} width={96} height={96} className='w-24 h-24 object-cover' alt={`Thumbnail ${index + 1}`} />
                                 </div>
                                 ) : null
                             ))
@@ -84,7 +85,7 @@ const filtered: any = concatArray.filter((ele)=>{
                             <MainImageSkeleton  />
                         ) : (
                             thumbnail ? (
-                                <img src={thumbnail} alt="Selected product" className="w-full h-full object-cover" />
+                                <Image src={thumbnail} width={384} height={384} alt="Selected product" className="w-full h-full object-cover" />
                             ) : (
                                 <div className="w-full h-full bg-gray-200 flex items-center justify-center">No Image</div>
                             )
@@ -96,7 +97,7 @@ const filtered: any = concatArray.filter((ele)=>{
                     <h1 className="text-3xl font-semibold text-foreground">{product?.product_title}</h1>
 
                     <div className="mt-6">
-                        <p className="text-muted-foreground line-through">MRP: ${product?.product_original_price}</p>
+                        <p className="text-muted-foreground line-through">MRP: {product?.product_price}</p>
                         <span className="text-muted-foreground">(inclusive of all taxes)</span>
                     </div>
 

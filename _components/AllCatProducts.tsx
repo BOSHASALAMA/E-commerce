@@ -81,7 +81,7 @@ All Categories          </h2>
             onClick={() => filterProducts(category.key)}
             className={`px-4 py-2 rounded-lg border transition-colors ${
               selectedCategory === category.key
-                ? 'bg-orange-500 dark:bg-blue-500 text-white'
+                ? 'bg-orange-700 dark:bg-blue-500 text-white'
                 : 'bg-white text-gray-700 border-gray-300 hover:bg-gray-50'
             }`}
           >
@@ -113,7 +113,7 @@ All Categories          </h2>
 
               <div className="w-full h-[300px] relative overflow-hidden">
                 <Image
-                  className="object-fill group-hover:scale-105 transition-transform duration-300"
+                  className="object-cover group-hover:scale-105 transition-transform duration-300"
                   src={`${product?.product_photo}`}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
@@ -149,6 +149,7 @@ All Categories          </h2>
                       aria-label="Add to cart"
                     >
                       <ShoppingCart className="h-4 w-4" />
+                      <span className="sr-only">Add to cart</span>
                     </Button>
                   </div>
                   {clothescategory.some(item => item.asin === product.asin) && (
@@ -197,13 +198,14 @@ All Categories          </h2>
                 {shoesCategory.some(item => item.asin === product.asin) && (
                     <div className={`w-full flex flex-col items-center gap-2 ${isMobile ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'} transition-opacity duration-300`}>
                       <div className="relative w-[90%] max-w-xs">
-                        <input
+                  <input
                           type="range"
                           min="36"
                           max="45"
                           value={selectedSizes[product.asin] || '36'}
                           onChange={(e) => setSelectedSizes(prev => ({ ...prev, [product.asin]: e.target.value }))}
                           className="w-full h-1 bg-gray-200 rounded-lg appearance-none cursor-pointer slider"
+                          aria-label="Select shoe size"
                         />
                         <div className="flex justify-between text-xs text-gray-500 mt-1">
                           {Array.from({ length: 10 }, (_, i) => (36 + i).toString()).map((size) => (
