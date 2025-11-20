@@ -3,14 +3,18 @@ import { Button } from '@/components/ui/button';
 import { AllProducts } from '@/types';
 import Image from 'next/image';
 import { useEffect, useState, useMemo, memo } from "react";
-import { Product, clothescategory, shoesCategory} from '@/utils';
+import { Product} from '@/utils';
+import { clothescategory } from '@/utils/clothes';
+import { shoesCategory } from '@/utils/shoes';
 import { useRouter } from 'next/navigation';
 import { ShoppingCart, Heart } from 'lucide-react';
 import { useCart } from '@/Context/context';
 import { topTrending } from '@/utils/filters';
 import Link from 'next/link';
 import { useRef } from 'react'
-import {motion} from 'framer-motion'
+import dynamic from 'next/dynamic'
+
+const MotionDiv = dynamic(() => import('framer-motion').then(mod => mod.motion.div), { ssr: false })
 import { toast } from 'sonner';
 
 const ProductSkeleton = () => (
@@ -59,7 +63,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
             Top Trending
           </h2>
           <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-green-600 mx-auto mb-8 rounded-full"></div>
-          <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+          <p className="text-gray-700 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
             Discover the most popular products loved by our customers.
           </p>
         </div>
@@ -73,7 +77,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         ) : (
           // Show actual products when loaded
           topTrending.map((product , i) => (
-     <motion.div
+     <MotionDiv
       initial={{opacity:0,y:50}}
       whileInView={{opacity:1,y:0}}
       viewport={{ once: true }}
@@ -99,6 +103,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                 size="icon"
                 className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
                 onClick={() => handleWishlist(product)}
+                aria-label={wishlist.some(item => item.product && item.product.asin === product.asin) ? 'Remove from wishlist' : 'Add to wishlist'}
               >
                 <Heart className={`h-4 w-4 ${wishlist.some(item => item.product && item.product.asin === product.asin) ? 'fill-red-500 text-red-500' : ''}`} />
               </Button>
@@ -115,6 +120,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                   }
                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
                 }}
+                aria-label="Add to cart"
               >
                 <ShoppingCart className="h-4 w-4" />
               </Button>
@@ -173,30 +179,30 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         </div>
         <div className="p-5">
           <div className='h-15'>
-            <p className="text-muted-foreground text-[15.4px] font-light">
+            <p className="text-gray-700 text-[15.4px] font-light">
             {product.product_title.replaceAll('&#x27;s',"").slice(0,35).toUpperCase()}...
           </p>
           </div>
           <div className="mt-2 flex justify-between items-center">
-            <p className="text-muted-foreground text-[12px] font-light">
+            <p className="text-gray-700 text-[12px] font-light">
               Price: {product.product_price}
             </p>
           </div>
 
         </div>
-    </motion.div>
+    </MotionDiv>
         )))}
       </div>
         <div className="text-center py-16 px-4 mt-32">
           <div className="animate-fade-in-up">
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-extrabold text-foreground dark:text-white mb-6 leading-tight">
               <span className="text-orange-500 dark:text-cyan-500">Hot Deals!</span>
-              <span className="block text-2xl md:text-4xl lg:text-5xl font-bold text-muted-foreground dark:text-gray-300 mt-2">
+              <span className="block text-2xl md:text-4xl lg:text-5xl font-bold text-gray-700 dark:text-gray-200 mt-2">
                 Get our best prices
               </span>
             </h2>
             <div className="w-24 h-1 bg-linear-to-r from-orange-500 to-red-600 dark:from-cyan-500 dark:to-green-600 mx-auto mb-8 rounded-full"></div>
-            <p className="text-muted-foreground text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+            <p className="text-gray-700 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
               Don't miss out on our limited-time offers and exclusive discounts.
             </p>
           </div>
@@ -210,7 +216,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         ) : (
           // Show actual products when loaded
           filteredProduct.map((product , i) => (
-     <motion.div
+     <MotionDiv
         initial={{opacity:0,y:50}}
         whileInView={{opacity:1,y:0}}
         viewport={{ once: true }}
@@ -236,6 +242,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                 size="icon"
                 className='bg-white hover:bg-gray-100 text-gray-800 rounded-full shadow-sm'
                 onClick={() => handleWishlist(product)}
+                aria-label={wishlist.some(item => item.product && item.product.asin === product.asin) ? 'Remove from wishlist' : 'Add to wishlist'}
               >
                 <Heart className={`h-4 w-4 ${wishlist.some(item => item.product && item.product.asin === product.asin) ? 'fill-red-500 text-red-500' : ''}`} />
               </Button>
@@ -252,6 +259,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
                   }
                   handleCart(product.asin, profile, product, selectedSizes[product.asin]);
                 }}
+                aria-label="Add to cart"
               >
                 <ShoppingCart className="h-4 w-4" />
               </Button>
@@ -292,7 +300,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
         </div>
         <div className="p-5">
           <div className='h-15'>
-            <p className="text-muted-foreground text-[15.4px] font-light">
+            <p className="text-gray-700 text-[15.4px] font-light">
             {product.product_title.replaceAll('&#x27;s',"").slice(0,35).toUpperCase()}...
           </p>
           </div>
@@ -327,7 +335,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
               </div>
             )}
         </div>
-    </motion.div>
+    </MotionDiv>
 
       )))}
         
@@ -339,7 +347,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
           ))
         ) : (
           <div ref={scrollRef} className='grid grid-cols-2 gap-5 mt-36 text-white'>
-<motion.div
+<MotionDiv
   initial={{opacity:0,y:50}}
   whileInView={{opacity:1,y:0}}
   transition={{duration:.8}}
@@ -352,8 +360,8 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
 <Link href='/categories/clothes'><p className='inline text-xs font-bold'>Shop Clothes</p></Link>
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
-</motion.div>
-  <motion.div
+</MotionDiv>
+  <MotionDiv
   initial={{opacity:0,y:50}}
   whileInView={{opacity:1,y:0}}
   transition={{duration:.8}}
@@ -366,7 +374,7 @@ const filteredProduct = useMemo(() => products.filter((ele) => ele.product_origi
 <Link href='/categories/electronics'><p className='inline text-xs font-bold'>Shop Headphone</p></Link>
 <span className='block w-4 h-0.5 bg-white group-hover:w-full transition-all duration-300'></span>
 </div>
-</motion.div>
+</MotionDiv>
           </div>
         )}
     </div>

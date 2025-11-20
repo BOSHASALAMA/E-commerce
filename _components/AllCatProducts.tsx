@@ -1,6 +1,9 @@
 'use client'
 import React, { useState, useEffect, useMemo, memo } from 'react'
-import { clothescategory, shoesCategory, electronicsCategory, furnitureCategory } from '@/utils'
+import { furnitureCategory } from '@/utils/furniture'
+import { clothescategory } from '@/utils/clothes'
+import { shoesCategory } from '@/utils/shoes'
+import { electronicsCategory } from '@/utils/electronics'
 import { AllProducts } from '@/types'
 import { Skeleton } from "@heroui/react"
 import { Button } from '@/components/ui/button'
@@ -143,6 +146,7 @@ All Categories          </h2>
                         }
                         handleCart(product.asin, profile, product, selectedSizes[product.asin]);
                       }}
+                      aria-label="Add to cart"
                     >
                       <ShoppingCart className="h-4 w-4" />
                     </Button>

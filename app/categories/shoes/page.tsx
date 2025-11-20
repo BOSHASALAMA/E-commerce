@@ -105,6 +105,7 @@ const page = () => {
                    }
                    handleCart(product.asin, profile, product, selectedSizes[product.asin]);
                  }}
+                 aria-label="Add to cart"
                >
                  <ShoppingCart className="h-4 w-4" />
                </Button>

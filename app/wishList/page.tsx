@@ -3,7 +3,8 @@ import { Button } from '@/components/ui/button';
 import { useCart } from '@/Context/context';
 import { CircleX, Heart, ShoppingCart, Plus } from 'lucide-react';
 import Link from 'next/link';
-import { clothescategory, shoesCategory } from '@/utils';
+import { clothescategory } from '@/utils/clothes'
+import { shoesCategory } from '@/utils/shoes'
 import { useState } from 'react';
 import { toast } from 'sonner';
 
@@ -129,6 +130,7 @@ const WishlistPage = () => {
                         handleCart(ele.product.asin, null, ele.product, selectedSizes[ele.product.asin]);
                       }}
                       className="bg-linear-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+                      aria-label="Add to cart"
                     >
                       <ShoppingCart className="w-4 h-4" />
                       <span className="hidden sm:inline">Add to Cart</span>

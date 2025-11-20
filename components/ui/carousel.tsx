@@ -67,14 +67,14 @@ const Slide = ({ slide, index, current, handleSlideClick }: SlideProps) => {
   const { src, button, title ,href } = slide;
 
   return (
-    <div className="absolute w-full h-full" style={{ left: `${index * 100}%` }}>
       <li
         ref={slideRef}
-        className="flex flex-1 flex-col items-center justify-center relative text-center text-white opacity-100 w-full h-full z-10"
+        className="absolute flex flex-1 flex-col items-center justify-center  text-center text-white opacity-100 w-full h-full z-10"
         onClick={() => handleSlideClick(index)}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
         style={{
+          left: `${index * 100}%`,
           transform: current !== index ? "scale(0.98)" : "scale(1)",
           transition: "transform 300ms cubic-bezier(0.4, 0, 0.2, 1)",
           transformOrigin: "center",
@@ -128,7 +128,6 @@ const Slide = ({ slide, index, current, handleSlideClick }: SlideProps) => {
           </div>
         </article>
       </li>
-    </div>
   );
 };
 

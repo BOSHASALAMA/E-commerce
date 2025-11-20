@@ -2,7 +2,10 @@
 import { useParams } from 'next/navigation';
 import {useState,useEffect} from 'react'
 import { AllProducts } from '../../../types';
-import { clothescategory , electronicsCategory, shoesCategory ,furnitureCategory} from '@/utils';
+import { furnitureCategory } from '@/utils/furniture'
+import { clothescategory } from '@/utils/clothes'
+import { shoesCategory } from '@/utils/shoes'
+import { electronicsCategory } from '@/utils/electronics'
 import { useCart } from '@/Context/context';
 import { toast } from 'sonner';
 

@@ -108,6 +108,7 @@ const checkLogged = (id:string)=>{
                    }
                    handleCart(product.asin, profile, product, selectedSize);
                  }}
+                 aria-label="Add to cart"
                >
                  <ShoppingCart className="h-4 w-4" />
                </Button>
